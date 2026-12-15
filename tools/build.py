@@ -5,7 +5,7 @@ from bs4 import BeautifulSoup
 
 SRC, OUT = sys.argv[1], sys.argv[2]
 DOMAIN = "https://reframe4impact.com"
-CAL = "https://calendly.com/houda-eljoundi-reframe4impact/30min"
+CAL = "https://calendly.com/contact-reframe4impact/30min"
 PAGES = [  # id dans la maquette, slug FR, slug EN, titres
   ("accueil",   "",           "",          "ReFrame 4Impact · Conseil ESG et durabilité", "ReFrame 4Impact · ESG & sustainability consulting"),
   ("expertises","expertises", "services",  "Expertises · ReFrame 4Impact", "Services · ReFrame 4Impact"),
