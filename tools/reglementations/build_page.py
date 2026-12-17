@@ -19,7 +19,7 @@ TPL = PUB / "fr" / "academie" / "index.html"
 DATA = PUB / "assets" / "reglementations" / "data.json"
 OUT = PUB / "fr" / "reglementations" / "index.html"
 
-TITLE = "Cartographie réglementaire ESG · Maroc et export · ReFrame 4Impact"
+TITLE = "Cartographie réglementaire ESG : qui impose quoi, à qui et quand · ReFrame 4Impact"
 DESC = ("Les réglementations durabilité et ESG qui s'appliquent aux entreprises marocaines et aux "
         "exportateurs vers l'Union européenne : textes, dates d'application, profils et secteurs concernés, sources officielles.")
 URL = "https://reframe4impact.com/fr/reglementations/"
@@ -34,60 +34,27 @@ def main_html(d):
         f"<a href=\"{e(t['src'][0]['u'])}\">Source</a></li>"
         for t in sorted(d["textes"], key=lambda t: (t["y"], t["n"]))
     )
-    pays = (
-        '<button type="button" class="chip" aria-pressed="true">Maroc</button>'
-        '<button type="button" class="chip" disabled>Tunisie <small>bientôt</small></button>'
-        '<button type="button" class="chip" disabled>Sénégal <small>bientôt</small></button>'
-        '<button type="button" class="chip" disabled>Côte d\'Ivoire <small>bientôt</small></button>'
-    )
     return f"""<main id="rg-app" data-src="/assets/reglementations/data.json?v={e(d['version'])}">
-<section class="rg-hero"><div class="wrap">
-<p class="eyebrow" style="color:var(--green)">Cartographie réglementaire</p>
-<h1 style="margin-top:16px">Qui impose <mark>quoi</mark>, à qui, et à partir de quand.</h1>
-<p class="lead">Les réglementations durabilité et ESG qui s'appliquent aux entreprises au Maroc, et celles de leurs marchés d'export. Choisissez votre profil et votre secteur, faites défiler les années, ouvrez une fiche pour lire le détail et la source officielle.</p>
-<div class="rg-country" role="group" aria-label="Pays"><span class="lbl">Pays</span>{pays}</div>
+<section class="rg-head"><div class="wrap">
+<h1>Cartographie réglementaire ESG : qui impose quoi, à qui et quand</h1>
 </div></section>
 
-<div class="rg-bar" role="region" aria-label="Filtres"><div class="wrap">
-<label for="rg-prof">Profil <select id="rg-prof"></select></label>
-<label for="rg-sect">Secteur <select id="rg-sect"></select></label>
-<div class="rg-seg" role="group" aria-label="Origine des textes">
-<button type="button" class="chip" data-orig="all" aria-pressed="true">Tous les textes</button>
-<button type="button" class="chip" data-orig="MA" aria-pressed="false">Textes marocains</button>
-<button type="button" class="chip" data-orig="ext" aria-pressed="false">Marchés d'export</button>
-</div>
-<button type="button" class="rg-reset" id="rg-reset">Réinitialiser</button>
-</div></div>
-
-<section class="block" style="padding-top:36px"><div class="wrap" style="display:block">
-<p class="eyebrow">La frise</p>
-<div class="rg-time">
-<div class="rg-year" id="rg-yv" aria-live="polite">2026</div>
-<div class="rg-slide"><input type="range" id="rg-yr" min="2003" max="2030" step="1" value="2026" aria-label="Année"><button type="button" class="rg-play" id="rg-play">Lecture</button></div>
-<div class="rg-ticks" aria-hidden="true"><span>2003</span><span>2010</span><span>2017</span><span>2024</span><span>2030</span></div>
-</div>
-<div class="rg-count" id="rg-count"></div>
-
-<div class="rg-map" aria-label="Carte des régulateurs, textes et profils concernés">
-<svg id="rg-sv" aria-hidden="true"></svg>
-<div class="rg-cols" id="rg-cols">
-<div class="rg-cw"><p class="rg-ch">Qui l'impose</p><div class="rg-col side" id="rg-cr"></div></div>
-<div class="rg-cw"><p class="rg-ch">Texte</p><div class="rg-col" id="rg-ct"></div></div>
-<div class="rg-cw"><p class="rg-ch">Qui est concerné</p><div class="rg-col side" id="rg-cp"></div></div>
-</div>
-</div>
-<p class="rg-hint">Touchez un régulateur ou un profil pour voir ses liens, un texte pour ouvrir sa fiche. Les pastilles orange indiquent la prochaine échéance.</p>
+<section class="rg-guide"><div class="wrap">
+<div class="rg-step"><p class="rg-sl"><span>1</span>Qui impose ?</p><div class="rg-tier rg-t1" id="rg-regs"></div></div>
+<div class="rg-arrow" aria-hidden="true"></div>
+<div class="rg-step"><p class="rg-sl"><span>2</span>Quoi ? <em id="rg-txh"></em></p><div class="rg-tier rg-t2" id="rg-texts" aria-live="polite"></div></div>
+<div class="rg-arrow" aria-hidden="true"></div>
+<div class="rg-step"><p class="rg-sl"><span>3</span>À qui ?</p><div class="rg-tier rg-t3" id="rg-profs"></div></div>
+<div class="rg-card" id="rg-card" aria-live="polite"></div>
 </div></section>
 
 <section class="block"><div class="wrap" style="display:block">
-<p class="eyebrow">À venir</p>
-<h2 style="font-size:clamp(28px,3.4vw,40px);margin:12px 0 22px">Les prochaines échéances</h2>
+<h2 class="rg-h2">Quand ? Les prochaines échéances</h2>
 <div class="rg-due" id="rg-dues"></div>
 </div></section>
 
 <section class="block"><div class="wrap" style="display:block">
-<p class="eyebrow">Les fiches · <span id="rg-nlist"></span></p>
-<h2 style="font-size:clamp(28px,3.4vw,40px);margin:12px 0 22px">Le détail de chaque texte</h2>
+<h2 class="rg-h2">Tous les textes en détail <small id="rg-nlist"></small></h2>
 <div class="rg-list" id="rg-rows"></div>
 <noscript><ul>{noscript}</ul></noscript>
 <p class="rg-disc" style="margin-top:22px">Page d'information, pas un avis juridique : vérifiez toujours les textes officiels avant de décider. Contenu vérifié au {e(d['verifie'])}. Les dates marquées « calculée » sont déduites des délais publiés. Une erreur ou un texte manquant ? Écrivez-nous à contact@reframe4impact.com.</p>

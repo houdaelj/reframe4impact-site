@@ -3,11 +3,6 @@
  "verifie": "17 décembre 2026",
  "regulateurs": [
   {
-   "id": "etat",
-   "n": "État marocain",
-   "s": "Lois, décrets, fiscalité"
-  },
-  {
    "id": "ammc",
    "n": "AMMC",
    "s": "Marché des capitaux"
@@ -18,14 +13,19 @@
    "s": "Banque centrale"
   },
   {
-   "id": "acaps",
-   "n": "ACAPS",
-   "s": "Assurances"
+   "id": "etat",
+   "n": "État marocain",
+   "s": "Lois, décrets, climat, fiscalité"
   },
   {
    "id": "cgem",
    "n": "CGEM",
    "s": "Patronat"
+  },
+  {
+   "id": "acaps",
+   "n": "ACAPS",
+   "s": "Assurances"
   },
   {
    "id": "ue",
