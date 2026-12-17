@@ -169,7 +169,7 @@ section.page.on{display:block;animation:rise .45s ease both}
 .acad-band h2{font-size:clamp(30px,4vw,46px)}
 .acad-band p{opacity:.82}
 .acad-band .eyebrow{color:color-mix(in srgb,var(--band-ink) 65%,transparent)}
-.course{background:var(--surface);color:var(--ink);border-radius:20px;padding:26px;display:grid;gap:14px;min-width:0}
+.course{background:var(--surface);color:var(--ink);border-radius:20px;padding:26px;display:grid;gap:14px;align-content:start;min-width:0}
 .course .tag{justify-self:start;font:500 11.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:999px;background:var(--green-soft);color:var(--green)}
 .course h3{font-size:26px}
 .course p{color:var(--muted);opacity:1}
