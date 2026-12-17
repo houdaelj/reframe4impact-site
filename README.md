@@ -16,6 +16,11 @@ L'Académie 4Impact reste un site séparé : https://academie-reframe4impact.net
 
 Le formulaire « contact » utilise Netlify Forms. Les messages arrivent dans Netlify > Forms ; activer une notification email vers contact@reframe4impact.com.
 
-## À compléter
+## Partage (LinkedIn, Open Graph) et icônes
 
-- Mentions légales : forme juridique, adresse du siège, numéro RC.
+Chaque page déclare une image de partage (`/assets/og-fr.png` ou `og-en.png`, 1200×627), son titre et sa description (`PDESC` dans `tools/build.py`). Les images et icônes sont dans `tools/static/` (copié tel quel dans `public/`) ; leur générateur est dans `tools/images/`.
+Pour vérifier un aperçu LinkedIn après mise en ligne : https://www.linkedin.com/post-inspector/
+
+## Sections publiées à part
+
+`public/fr/reglementations/`, `public/en/regulations/` et `public/assets/reglementations/` (cartographie réglementaire) ne sont pas générés par `build.sh`, qui les conserve.
