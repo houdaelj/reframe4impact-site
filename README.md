@@ -1,7 +1,7 @@
 # Site ReFrame 4Impact
 
 Site vitrine de ReFrame 4Impact (conseil ESG et durabilité, Maroc – France), en français et en anglais.
-L'Académie 4Impact reste un site séparé : https://academie-reframe4impact.netlify.app/
+L'Académie 4Impact reste un site séparé : https://academie.reframe4impact.com/
 
 ## Structure
 

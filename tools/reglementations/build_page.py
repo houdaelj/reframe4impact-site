@@ -66,7 +66,7 @@ def main_html(d):
 <p class="eyebrow">Et pour votre entreprise ?</p>
 <h2>Quels textes s'appliquent vraiment à vous, et par quoi commencer ?</h2>
 <p>ReFrame 4Impact accompagne les entreprises marocaines et les exportateurs dans leur démarche RSE et leur mise en conformité ESG, du diagnostic au reporting.</p>
-<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-primary" href="https://calendly.com/contact-reframe4impact/30min" rel="noopener" target="_blank">Réserver un échange <span class="arr">→</span></a><a class="btn btn-ghost" href="https://academie-reframe4impact.netlify.app/" rel="noopener" target="_blank">Parcours CBAM de l'Académie</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-primary" href="https://calendly.com/contact-reframe4impact/30min" rel="noopener" target="_blank">Réserver un échange <span class="arr">→</span></a><a class="btn btn-ghost" href="https://academie.reframe4impact.com/" rel="noopener" target="_blank">Parcours CBAM de l'Académie</a></div>
 </div>
 </div>
 </div></div>
@@ -92,6 +92,7 @@ def build():
     out = out.replace('href="/fr/academie/" hreflang="fr"', 'href="/fr/reglementations/" hreflang="fr"')
     # navigation : plus de page courante
     out = out.replace('<a aria-current="page" class="acad" href="/fr/academie/">', '<a class="acad" href="/fr/academie/">')
+    out = out.replace('<a href="/fr/reglementations/">Réglementations</a>', '<a aria-current="page" href="/fr/reglementations/">Réglementations</a>', 1)
     out = out.replace('<link rel="stylesheet" href="/assets/style.css">',
                       f'<link rel="stylesheet" href="/assets/style.css">\n<link rel="stylesheet" href="/assets/reglementations/carto.css?v={e(d["version"])}">')
     out = out.replace('<script src="/assets/site.js" defer></script>',
