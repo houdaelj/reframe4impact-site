@@ -17,6 +17,47 @@ DESC = {
  "fr": "ReFrame 4Impact accompagne les entreprises et les organisations au Maroc et en France : reporting ESG, bilan carbone, économie circulaire, formation. Changer de regard, accélérer l'impact.",
  "en": "ReFrame 4Impact supports companies and organizations in Morocco and France: ESG reporting, carbon footprint, circular economy, training. Shifting perspectives, driving impact.",
 }
+# Description propre à chaque page (Google et aperçu de partage LinkedIn)
+PDESC = {
+ ("expertises","fr"): "Reporting ESG, bilan carbone et plan de réduction, économie circulaire, politiques RH, formations et analyses sectorielles pour les entreprises et les organisations, au Maroc et en France.",
+ ("expertises","en"): "ESG reporting, carbon footprint and reduction plans, circular economy, HR policies, training and sector analyses for companies and organizations in Morocco and France.",
+ ("methode","fr"): "Cadrage, proposition, exécution, livraison et suivi : une méthode en quatre étapes, co-construite avec vos équipes et ajustée à votre maturité.",
+ ("methode","en"): "Scoping, proposal, execution, delivery and follow-up: a four-step approach, co-created with your team and adjusted to your maturity.",
+ ("academie","fr"): "L'Académie 4Impact, l'initiative pédagogique de ReFrame 4Impact : des parcours courts pour passer de la réglementation à l'action, à commencer par le CBAM pour les exportateurs.",
+ ("academie","en"): "The 4Impact Academy, ReFrame 4Impact's learning initiative: short courses to move from regulation to action, starting with CBAM for exporters.",
+ ("contact","fr"): "Parlons de votre projet : réservez un échange de 30 minutes ou écrivez-nous à contact@reframe4impact.com. Français, anglais, arabe.",
+ ("contact","en"): "Let's talk about your project: book a 30-minute call or write to contact@reframe4impact.com. French, English, Arabic.",
+}
+OG_ALT = {"fr": "ReFrame 4Impact, conseil ESG et durabilité au Maroc et en France", "en": "ReFrame 4Impact, ESG and sustainability consulting in Morocco and France"}
+LINKEDIN = ""  # adresse de la page LinkedIn de ReFrame 4Impact, à renseigner
+
+def head_meta(lang, title, desc, page_url):
+    """Balises de partage (Open Graph, LinkedIn, X) et icônes, communes à toutes les pages."""
+    return f"""<meta property="og:type" content="website">
+<meta property="og:site_name" content="ReFrame 4Impact">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{page_url}">
+<meta property="og:locale" content="{'fr_FR' if lang=='fr' else 'en_GB'}">
+<meta property="og:locale:alternate" content="{'en_GB' if lang=='fr' else 'fr_FR'}">
+<meta property="og:image" content="{DOMAIN}/assets/og-{lang}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="{OG_ALT[lang]}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E8E5DF">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">"""
+
+def org_jsonld(lang):
+    import json
+    d = {"@context": "https://schema.org", "@type": "Organization", "name": "ReFrame 4Impact",
+         "url": DOMAIN + "/", "logo": DOMAIN + "/assets/logo-512.png", "email": "contact@reframe4impact.com",
+         "description": DESC[lang], "areaServed": ["MA", "FR"], "knowsLanguage": ["fr", "en", "ar"]}
+    if LINKEDIN: d["sameAs"] = [LINKEDIN]
+    return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + '</script>'
+
 EXTRA = {"mentions-legales": ("mentions-legales", "legal-notice"), "confidentialite": ("confidentialite", "privacy")}
 def url(lang, pid):
     if pid in EXTRA:
@@ -92,26 +133,23 @@ def build_page(pid, lang, slug_fr, slug_en, title):
     for a in header.select("nav.main a"):
         if a["href"] == url(lang, pid): a["aria-current"] = "page"
     alt = {l: DOMAIN + url(l, pid) for l in ("fr", "en")}
+    desc = PDESC.get((pid, lang), DESC[lang])
+    jsonld = ("\n" + org_jsonld(lang)) if pid == "accueil" else ""
     page = f"""<!doctype html>
 <html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{title}</title>
-<meta name="description" content="{DESC[lang]}">
+<meta name="description" content="{desc}">
 <link rel="canonical" href="{alt[lang]}">
 <link rel="alternate" hreflang="fr" href="{alt['fr']}">
 <link rel="alternate" hreflang="en" href="{alt['en']}">
 <link rel="alternate" hreflang="x-default" href="{alt['fr']}">
-<meta property="og:type" content="website">
-<meta property="og:title" content="{title}">
-<meta property="og:description" content="{DESC[lang]}">
-<meta property="og:url" content="{alt[lang]}">
-<meta property="og:locale" content="{'fr_FR' if lang=='fr' else 'en_GB'}">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+{head_meta(lang, title, desc, alt[lang])}{jsonld}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Manrope:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
@@ -135,7 +173,7 @@ for pid, sfr, sen, tfr, ten in PAGES:
         build_page(pid, lang, sfr, sen, t)
 
 # Page de remerciement après envoi du formulaire, et 404
-def simple(lang, path, title, h1, p, cta_href, cta):
+def simple(lang, path, title, h1, p, cta_href, cta, pid=None, desc=None):
     base = open(OUT + url(lang, "contact") + "index.html", encoding="utf-8").read()
     s = BeautifulSoup(base, "lxml")
     s.title.string = title
@@ -143,9 +181,22 @@ def simple(lang, path, title, h1, p, cta_href, cta):
     sec.clear()
     body = f'<p style="margin-top:28px"><a class="btn btn-primary" href="{cta_href}">{cta}</a></p>' if cta else ""
     sec.append(BeautifulSoup(f'<div class="subhero"><div class="wrap"><h1>{h1}</h1>{p}{body}</div></div>', "html.parser"))
-    s.find("meta", attrs={"name": "description"})
-    for l in s.find_all("link", rel=["canonical", "alternate"]): l.decompose()
-    rob = s.new_tag("meta", attrs={"name": "robots", "content": "noindex"}); s.head.append(rob)
+    desc = desc or DESC[lang]
+    s.find("meta", attrs={"name": "description"})["content"] = desc
+    for m in s.find_all("meta", property=True):
+        if m["property"].startswith("og:") or m["property"] == "twitter:card": m.decompose()
+    for m in s.find_all("meta", attrs={"name": "twitter:card"}): m.decompose()
+    for l in s.find_all("link", rel=["canonical", "alternate", "icon", "apple-touch-icon"]): l.decompose()
+    tf = s.find("meta", attrs={"name": "theme-color"})
+    if tf: tf.decompose()
+    if pid:  # page indexable : adresse canonique et version dans l'autre langue
+        alt = {l: DOMAIN + url(l, pid) for l in ("fr", "en")}
+        page_url = alt[lang]
+        links = f'<link rel="canonical" href="{alt[lang]}"><link rel="alternate" hreflang="fr" href="{alt["fr"]}"><link rel="alternate" hreflang="en" href="{alt["en"]}"><link rel="alternate" hreflang="x-default" href="{alt["fr"]}">'
+    else:
+        page_url = DOMAIN + path.replace("index.html", "")
+        links = '<meta name="robots" content="noindex">'
+    s.find("meta", attrs={"name": "description"}).insert_after(BeautifulSoup(links + head_meta(lang, title, desc, page_url), "html.parser"))
     os.makedirs(os.path.dirname(OUT + path), exist_ok=True)
     open(OUT + path, "w", encoding="utf-8").write(str(s))
 simple("fr", url("fr","contact")+"merci/index.html", "Message envoyé · ReFrame 4Impact", "Merci, votre message est bien parti.", "<p>Nous vous répondons au plus vite. Vous pouvez aussi réserver directement un échange de 30 minutes.</p>", CAL, "Réserver un échange")
@@ -170,7 +221,7 @@ priv_en = """<div class="legal"><h2>Data we collect</h2><p>When you use the cont
 <h2>Service providers</h2><p>Form messages are received through Netlify, our hosting provider. Call booking happens on Calendly, which applies its own privacy policy.</p>
 <h2>Retention</h2><p>We keep your messages for as long as needed to handle your request and follow up on our conversation.</p>
 <h2>Your rights</h2><p>You can ask to access, correct or delete your data by writing to contact@reframe4impact.com, in line with Moroccan law 09-08 and the GDPR.</p></div>"""
-simple("fr", url("fr","mentions-legales")+"index.html", "Mentions légales · ReFrame 4Impact", "Mentions légales", legal_fr, "", "")
-simple("en", url("en","mentions-legales")+"index.html", "Legal notice · ReFrame 4Impact", "Legal notice", legal_en, "", "")
-simple("fr", url("fr","confidentialite")+"index.html", "Confidentialité · ReFrame 4Impact", "Politique de confidentialité", priv_fr, "", "")
-simple("en", url("en","confidentialite")+"index.html", "Privacy · ReFrame 4Impact", "Privacy policy", priv_en, "", "")
+simple("fr", url("fr","mentions-legales")+"index.html", "Mentions légales · ReFrame 4Impact", "Mentions légales", legal_fr, "", "", "mentions-legales", "Mentions légales de ReFrame 4Impact : éditeur, siège, RC, ICE et hébergeur du site.")
+simple("en", url("en","mentions-legales")+"index.html", "Legal notice · ReFrame 4Impact", "Legal notice", legal_en, "", "", "mentions-legales", "ReFrame 4Impact legal notice: publisher, registered office, trade register, ICE and hosting provider.")
+simple("fr", url("fr","confidentialite")+"index.html", "Confidentialité · ReFrame 4Impact", "Politique de confidentialité", priv_fr, "", "", "confidentialite", "Politique de confidentialité de ReFrame 4Impact : données collectées par le formulaire de contact, usage, conservation et droits.")
+simple("en", url("en","confidentialite")+"index.html", "Privacy · ReFrame 4Impact", "Privacy policy", priv_en, "", "", "confidentialite", "ReFrame 4Impact privacy policy: data collected through the contact form, use, retention and your rights.")
