@@ -13,6 +13,17 @@
   to = "/fr/"
   status = 302
 
+# Page Méthode retirée le 22/12 (l'essentiel est sur Expertises)
+[[redirects]]
+  from = "/fr/methode/*"
+  to = "/fr/expertises/"
+  status = 301
+
+[[redirects]]
+  from = "/en/approach/*"
+  to = "/en/services/"
+  status = 301
+
 [[headers]]
   for = "/*"
   [headers.values]
