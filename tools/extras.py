@@ -31,8 +31,8 @@ open(OUT+'/netlify.toml','w').write('''[build]
     Referrer-Policy = "strict-origin-when-cross-origin"
 ''')
 open(OUT+'/robots.txt','w').write(f'User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n')
-paths=['', 'expertises/','academie/','contact/','mentions-legales/','confidentialite/']
-en=['', 'services/','academy/','contact/','legal-notice/','privacy/']
+paths=['', 'expertises/','analyses/','academie/','contact/','mentions-legales/','confidentialite/']
+en=['', 'services/','insights/','academy/','contact/','legal-notice/','privacy/']
 urls=''.join(f'<url><loc>{DOMAIN}/fr/{a}</loc><xhtml:link rel="alternate" hreflang="fr" href="{DOMAIN}/fr/{a}"/><xhtml:link rel="alternate" hreflang="en" href="{DOMAIN}/en/{b}"/></url><url><loc>{DOMAIN}/en/{b}</loc><xhtml:link rel="alternate" hreflang="fr" href="{DOMAIN}/fr/{a}"/><xhtml:link rel="alternate" hreflang="en" href="{DOMAIN}/en/{b}"/></url>' for a,b in zip(paths,en))
 urls+=f'<url><loc>{DOMAIN}/fr/reglementations/</loc></url><url><loc>{DOMAIN}/fr/reglementations/maroc/</loc></url>'
 open(OUT+'/sitemap.xml','w').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}</urlset>\n')

@@ -252,6 +252,24 @@ body:has(section[data-page="academie"].on) .tools .btn-primary{background:transp
   .prog-cols{grid-template-columns:1fr}
 }
 
+/* page Analyses (articles Substack) */
+.posts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.post{display:flex;flex-direction:column;gap:12px;padding:clamp(24px,2.6vw,34px);background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .2s ease}
+.post:hover{border-color:var(--ink)}
+.post h2{font-size:clamp(24px,2.2vw,30px);line-height:1.1}
+.post p{color:var(--muted);font-size:16px}
+.post .post-meta{font-size:14px;font-weight:600;color:var(--soft)}
+.post-go{margin-top:auto;padding-top:8px;font-weight:600;color:var(--terra)}
+.post.feat{grid-column:1/-1;background:var(--accent);border-color:var(--accent);color:#F4F2EE;padding:clamp(28px,3.4vw,48px)}
+.post.feat h2{font-size:clamp(32px,3.6vw,48px);color:#F4F2EE}
+.post.feat p{color:#D5DAEA;font-size:18px;max-width:40em}
+.post.feat .post-meta{color:var(--saffron)}
+.post.feat .post-go{color:var(--saffron)}
+.news{margin-top:40px;padding-top:28px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.news h2{font-size:clamp(26px,2.6vw,34px)}
+.news p{color:var(--muted);margin-top:8px}
+@media (max-width:720px){.posts{grid-template-columns:1fr}}
+
 /* pied de page */
 footer{margin-top:24px;background:var(--band);color:var(--band-ink);position:relative;overflow:hidden;
   --logo-ink:#F4F2EE;--logo-ring:#E0A526;--logo-leaf:#D5DAEA;--logo-sub:#AEB3C2}
@@ -299,6 +317,7 @@ footer .base > span:last-child{display:flex;gap:24px}
     <a class="logo" href="#accueil" aria-label="ReFrame 4Impact"><svg class="logo-svg" aria-hidden="true"><use href="#r4i-logo"/></svg></a>
     <nav class="main" id="nav" aria-label="Navigation">
       <a href="#expertises"><span class="fr">Expertises</span><span class="en">Services</span></a>
+      <a href="#analyses"><span class="fr">Analyses</span><span class="en">Insights</span></a>
       <a href="#academie" class="acad"><span class="fr">L'Académie 4Impact</span><span class="en">4Impact Academy</span></a>
       <a href="/fr/reglementations/"><span class="fr">Réglementations</span><span class="en">Regulations</span></a>
       <a href="#contact">Contact</a>
@@ -576,6 +595,49 @@ footer .base > span:last-child{display:flex;gap:24px}
   </div></div>
 </section>
 
+<!-- ===================== ANALYSES (articles Substack) ===================== -->
+<section class="page" data-page="analyses">
+  <div class="subhero"><div class="wrap">
+    <h1><span class="fr">Analyses</span><span class="en">Insights</span></h1>
+    <p><span class="fr">Nos articles sur la durabilité en entreprise, publiés sur notre Substack.</span><span class="en">Our articles on corporate sustainability, published on our Substack.</span></p>
+  </div></div>
+  <div class="block" style="padding-top:8px"><div class="wrap">
+    <div class="posts">
+      <a class="post feat fr" href="https://reframe4impact.substack.com/p/repenser-le-bilan-carbone" target="_blank" rel="noopener">
+        <p class="post-meta">13 novembre 2026</p>
+        <h2>Repenser le bilan carbone</h2>
+        <p>Pourquoi tant de bilans carbone finissent dans un tiroir, et comment faire en sorte que le vôtre ait vraiment du sens.</p>
+        <span class="post-go">Lire sur Substack</span>
+      </a>
+      <a class="post feat en" href="https://reframe4impact.substack.com/p/reframing-carbon-accounting" target="_blank" rel="noopener">
+        <p class="post-meta">13 November 2026</p>
+        <h2>Reframing Carbon Accounting</h2>
+        <p>Why so many carbon footprints end up in a drawer, and how to make yours actually mean something.</p>
+        <span class="post-go">Read on Substack</span>
+      </a>
+      <a class="post" href="https://reframe4impact.substack.com/p/reframing-change" target="_blank" rel="noopener">
+        <p class="post-meta"><span class="fr">6 octobre 2025, article en anglais</span><span class="en">6 October 2025</span></p>
+        <h2>ReFraming Change</h2>
+        <p><span class="fr">Des mouvements sociaux à la durabilité en entreprise : c'est la culture qui décide de ce qui change vraiment.</span><span class="en">From social movements to corporate sustainability, culture decides what truly transforms.</span></p>
+        <span class="post-go"><span class="fr">Lire sur Substack</span><span class="en">Read on Substack</span></span>
+      </a>
+      <a class="post" href="https://reframe4impact.substack.com/p/reframing-business-responsibility" target="_blank" rel="noopener">
+        <p class="post-meta"><span class="fr">28 septembre 2025, article en anglais</span><span class="en">28 September 2025</span></p>
+        <h2>Reframing Responsibility</h2>
+        <p><span class="fr">Dépasser les check-lists et les rapports sur papier glacé pour créer un impact réel et mesurable.</span><span class="en">Moving beyond checklists and glossy reports to create real, measurable impact.</span></p>
+        <span class="post-go"><span class="fr">Lire sur Substack</span><span class="en">Read on Substack</span></span>
+      </a>
+    </div>
+    <div class="news">
+      <div>
+        <h2><span class="fr">Recevoir les prochaines analyses</span><span class="en">Get the next insights</span></h2>
+        <p><span class="fr">Un e-mail à chaque nouvel article, depuis notre Substack. Désinscription en un clic.</span><span class="en">One email per new article, from our Substack. Unsubscribe in one click.</span></p>
+      </div>
+      <a class="btn btn-primary" href="https://reframe4impact.substack.com/subscribe" target="_blank" rel="noopener"><span class="fr">S'abonner</span><span class="en">Subscribe</span></a>
+    </div>
+  </div></div>
+</section>
+
 <!-- ===================== CONTACT ===================== -->
 <section class="page" data-page="contact">
   <div class="subhero"><div class="wrap">
@@ -623,6 +685,7 @@ footer .base > span:last-child{display:flex;gap:24px}
         <li><a href="https://academie.reframe4impact.com/" target="_blank" rel="noopener"><span class="fr">Parcours CBAM exportateurs</span><span class="en">CBAM exporter path</span></a></li>
         <li><a href="/fr/reglementations/"><span class="fr">Cartographie réglementaire</span><span class="en">Regulatory map (FR)</span></a></li>
       </ul><h2 class="ft-h" style="margin-top:22px"><span class="fr">Cabinet</span><span class="en">Company</span></h2><ul>
+        <li><a href="#analyses"><span class="fr">Analyses</span><span class="en">Insights</span></a></li>
         <li><a href="#contact">Contact</a></li>
       </ul></div>
       <div><h2 class="ft-h">Contact</h2><ul>
