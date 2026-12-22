@@ -250,18 +250,27 @@ body:has(section[data-page="academie"].on) .tools .btn-primary{background:transp
   .prog-cols{grid-template-columns:1fr}
 }
 
-/* page Analyses (articles Substack) */
+/* page Décryptages / Insights (articles Substack) */
 .posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .post{display:flex;flex-direction:column;gap:12px;padding:clamp(24px,2.6vw,34px);background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .2s ease}
 .post:hover{border-color:var(--ink)}
 .post h2{font-size:clamp(24px,2.2vw,30px);line-height:1.1}
 .post p{color:var(--muted);font-size:16px}
-.post .post-meta{font-size:14px;font-weight:600;color:var(--soft)}
+.post .post-meta{font-size:14px;font-weight:600;color:var(--soft);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.post h2 a{color:inherit;text-decoration:none}
+.post h2 a:hover{text-decoration:underline;text-underline-offset:4px}
+.post-go{text-decoration:none}
+.post-langs{display:inline-flex;gap:6px}
+.post-lang{display:inline-block;min-width:34px;padding:3px 7px;border:1px solid currentColor;font-size:12px;font-weight:700;line-height:1.2;text-align:center;color:var(--ink);text-decoration:none}
+a.post-lang:first-child{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+a.post-lang:hover{border-color:var(--terra);color:var(--terra)}
+a.post-lang:first-child:hover{background:var(--terra);border-color:var(--terra);color:var(--paper)}
+.post.feat .post-lang{color:#F4F2EE}
 .post-go{margin-top:auto;padding-top:8px;font-weight:600;color:var(--terra)}
 .post.feat{grid-column:1/-1;background:var(--accent);border-color:var(--accent);color:#F4F2EE;padding:clamp(28px,3.4vw,48px)}
 .post.feat h2{font-size:clamp(32px,3.6vw,48px);color:#F4F2EE}
 .post.feat p{color:#D5DAEA;font-size:18px;max-width:40em}
-.post.feat .post-meta{color:var(--saffron)}
+.post.feat .post-meta{color:var(--saffron);max-width:none}
 .post.feat .post-go{color:var(--saffron)}
 .news{margin-top:40px;padding-top:28px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
 .news h2{font-size:clamp(26px,2.6vw,34px)}

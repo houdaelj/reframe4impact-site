@@ -9,7 +9,7 @@ CAL = "https://calendly.com/contact-reframe4impact/30min"
 PAGES = [  # id dans la maquette, slug FR, slug EN, titres
   ("accueil",   "",           "",          "ReFrame 4Impact · Conseil ESG et durabilité", "ReFrame 4Impact · ESG & sustainability consulting"),
   ("expertises","expertises", "services",  "Expertises · ReFrame 4Impact", "Services · ReFrame 4Impact"),
-  ("analyses",  "analyses",   "insights",  "Analyses · ReFrame 4Impact", "Insights · ReFrame 4Impact"),
+  ("analyses",  "decryptages", "insights",  "Décryptages · ReFrame 4Impact", "Insights · ReFrame 4Impact"),
   ("academie",  "academie",   "academy",   "L'Académie 4Impact · ReFrame 4Impact", "4Impact Academy · ReFrame 4Impact"),
   ("contact",   "contact",    "contact",   "Contact · ReFrame 4Impact", "Contact · ReFrame 4Impact"),
 ]
@@ -23,7 +23,7 @@ PDESC = {
  ("expertises","en"): "ESG reporting, carbon footprint and reduction plans, circular economy, HR policies, training and sector analyses for companies and organizations in Morocco and France.",
  ("academie","fr"): "L'Académie 4Impact, l'initiative pédagogique de ReFrame 4Impact : des parcours courts pour passer de la réglementation à l'action, à commencer par le CBAM pour les exportateurs.",
  ("academie","en"): "The 4Impact Academy, ReFrame 4Impact's learning initiative: short courses to move from regulation to action, starting with CBAM for exporters.",
- ("analyses","fr"): "Les analyses de ReFrame 4Impact sur la durabilité en entreprise : bilan carbone, responsabilité, conduite du changement. Articles publiés sur notre Substack.",
+ ("analyses","fr"): "Les décryptages de ReFrame 4Impact sur la durabilité en entreprise : bilan carbone, responsabilité, conduite du changement. Articles publiés sur notre Substack.",
  ("analyses","en"): "ReFrame 4Impact insights on corporate sustainability: carbon accounting, responsibility, change. Articles published on our Substack.",
  ("contact","fr"): "Parlons de votre projet : réservez un échange de 30 minutes ou écrivez-nous à contact@reframe4impact.com. Français, anglais, arabe.",
  ("contact","en"): "Let's talk about your project: book a 30-minute call or write to contact@reframe4impact.com. French, English, Arabic.",
