@@ -219,6 +219,9 @@ body:has(section[data-page="academie"].on) .tools .btn-primary{background:transp
 .prog h3{font-family:var(--font);font-size:15px;font-weight:600;letter-spacing:0;color:var(--saffron);margin-bottom:8px}
 .prog ol{margin:0;padding-left:22px;display:grid;gap:6px;color:#F4F2EE}
 .tools-incl{margin-top:16px;font-size:15px}
+.pack-note{display:flex;align-items:center;gap:6px;font-size:14px;color:#D5DAEA;margin:-4px 0 8px}
+.pack-note svg{width:14px;height:14px;flex:none}
+.pack-list{margin:0;padding-left:20px;display:grid;gap:6px;color:#C3C9DE}
 .acad-next{background:var(--surface-2);border:1px solid var(--line);padding:clamp(24px,2.6vw,34px);display:flex;flex-direction:column;gap:14px;scroll-margin-top:96px}
 .acad-next .status{color:var(--soft)}
 .ill-books{width:180px;margin:4px 0}

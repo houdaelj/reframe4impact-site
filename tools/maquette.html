@@ -224,6 +224,9 @@ body:has(section[data-page="academie"].on) .tools .btn-primary{background:transp
 .prog h3{font-family:var(--font);font-size:15px;font-weight:600;letter-spacing:0;color:var(--saffron);margin-bottom:8px}
 .prog ol{margin:0;padding-left:22px;display:grid;gap:6px;color:#F4F2EE}
 .tools-incl{margin-top:16px;font-size:15px}
+.pack-note{display:flex;align-items:center;gap:6px;font-size:14px;color:#D5DAEA;margin:-4px 0 8px}
+.pack-note svg{width:14px;height:14px;flex:none}
+.pack-list{margin:0;padding-left:20px;display:grid;gap:6px;color:#C3C9DE}
 .acad-next{background:var(--surface-2);border:1px solid var(--line);padding:clamp(24px,2.6vw,34px);display:flex;flex-direction:column;gap:14px;scroll-margin-top:96px}
 .acad-next .status{color:var(--soft)}
 .ill-books{width:180px;margin:4px 0}
@@ -526,10 +529,10 @@ footer .base > span:last-child{display:flex;gap:24px}
           </g>
         </svg>
         <details class="prog">
-          <summary><span class="fr">Voir le programme en 8 étapes</span><span class="en">See the 8-step programme</span></summary>
+          <summary><span class="fr">Voir le programme</span><span class="en">See the programme</span></summary>
           <div class="prog-cols">
             <div>
-              <h3><span class="fr">L'essentiel, environ 25 min</span><span class="en">Essentials, about 25 min</span></h3>
+              <h3><span class="fr">L'essentiel, 25 minutes</span><span class="en">Essentials, 25 minutes</span></h3>
               <ol>
                 <li><span class="fr">Le CBAM en 10 minutes</span><span class="en">CBAM in 10 minutes</span></li>
                 <li><span class="fr">Suis-je concerné ?</span><span class="en">Am I in scope?</span></li>
@@ -538,13 +541,14 @@ footer .base > span:last-child{display:flex;gap:24px}
               </ol>
             </div>
             <div>
-              <h3><span class="fr">Pour approfondir, environ 1 h 30</span><span class="en">Going further, about 1 h 30</span></h3>
-              <ol start="5">
+              <h3><span class="fr">Pack Cap CBAM, 4 modules approfondis</span><span class="en">Cap CBAM Pack, 4 in-depth modules</span></h3>
+              <p class="pack-note"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="3" y="7" width="10" height="7" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span class="fr">Inclus dans le Pack Cap CBAM</span><span class="en">Included in the Cap CBAM Pack</span></p>
+              <ul class="pack-list">
                 <li><span class="fr">Le modèle de communication UE</span><span class="en">The EU communication template</span></li>
                 <li><span class="fr">Calculer vos émissions</span><span class="en">Calculating your emissions</span></li>
                 <li><span class="fr">Valeurs par défaut et vérification</span><span class="en">Default values and verification</span></li>
                 <li><span class="fr">Le Maroc face au CBAM</span><span class="en">Morocco and CBAM</span></li>
-              </ol>
+              </ul>
             </div>
           </div>
           <p class="tools-incl"><span class="fr">Outils inclus : quiz, calculateur et autodiagnostic.</span><span class="en">Tools included: quiz, calculator and self-assessment.</span></p>
