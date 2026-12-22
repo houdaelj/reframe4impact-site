@@ -29,7 +29,7 @@ PDESC = {
  ("contact","en"): "Let's talk about your project: book a 30-minute call or write to contact@reframe4impact.com. French, English, Arabic.",
 }
 OG_ALT = {"fr": "ReFrame 4Impact, conseil ESG et durabilité au Maroc et en France", "en": "ReFrame 4Impact, ESG and sustainability consulting in Morocco and France"}
-LINKEDIN = ""  # adresse de la page LinkedIn de ReFrame 4Impact, à renseigner
+LINKEDIN = "https://www.linkedin.com/company/reframe-4impact/"  # page LinkedIn de ReFrame 4Impact
 
 def head_meta(lang, title, desc, page_url):
     """Balises de partage (Open Graph, LinkedIn, X) et icônes, communes à toutes les pages."""
