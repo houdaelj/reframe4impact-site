@@ -250,6 +250,24 @@ body:has(section[data-page="academie"].on) .tools .btn-primary{background:transp
   .prog-cols{grid-template-columns:1fr}
 }
 
+/* page Analyses (articles Substack) */
+.posts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.post{display:flex;flex-direction:column;gap:12px;padding:clamp(24px,2.6vw,34px);background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .2s ease}
+.post:hover{border-color:var(--ink)}
+.post h2{font-size:clamp(24px,2.2vw,30px);line-height:1.1}
+.post p{color:var(--muted);font-size:16px}
+.post .post-meta{font-size:14px;font-weight:600;color:var(--soft)}
+.post-go{margin-top:auto;padding-top:8px;font-weight:600;color:var(--terra)}
+.post.feat{grid-column:1/-1;background:var(--accent);border-color:var(--accent);color:#F4F2EE;padding:clamp(28px,3.4vw,48px)}
+.post.feat h2{font-size:clamp(32px,3.6vw,48px);color:#F4F2EE}
+.post.feat p{color:#D5DAEA;font-size:18px;max-width:40em}
+.post.feat .post-meta{color:var(--saffron)}
+.post.feat .post-go{color:var(--saffron)}
+.news{margin-top:40px;padding-top:28px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.news h2{font-size:clamp(26px,2.6vw,34px)}
+.news p{color:var(--muted);margin-top:8px}
+@media (max-width:720px){.posts{grid-template-columns:1fr}}
+
 /* pied de page */
 footer{margin-top:24px;background:var(--band);color:var(--band-ink);position:relative;overflow:hidden;
   --logo-ink:#F4F2EE;--logo-ring:#E0A526;--logo-leaf:#D5DAEA;--logo-sub:#AEB3C2}
