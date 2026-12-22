@@ -194,6 +194,64 @@ textarea{min-height:140px;resize:vertical}
 .eyebrow{font:600 15px/1.3 var(--font);color:var(--ink)}
 .tablewrap{overflow-x:auto}
 
+/* page Académie (recommandations de Houda, 22/12) : CBAM en marine sur deux tiers, parcours à venir en écru sur un tiers */
+body:has(section[data-page="academie"].on) .tools .btn-primary{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.acad-intro{padding-block:56px 28px}
+.acad-intro p{margin-top:14px}
+.acad-count{display:none;font-size:16px!important;font-weight:600;color:var(--ink)!important}
+.acad-count a{color:var(--terra)}
+.acad-grid-wrap{padding-top:0}
+.acad-grid{display:grid;grid-template-columns:2fr 1fr;gap:16px;align-items:stretch}
+.acad-grid > *{min-width:0}
+.status{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
+.status i{width:9px;height:9px;border-radius:50%;background:var(--saffron)}
+.acad-main{background:var(--accent);color:#F4F2EE;display:grid;grid-template-rows:1fr auto;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:12px 28px;padding:clamp(26px,3vw,40px)}
+.acad-main .status{color:var(--saffron)}
+.acad-main-txt{display:grid;gap:16px;align-content:start}
+.acad-main h2{font-size:clamp(32px,3.4vw,46px);line-height:1.02;color:#F4F2EE}
+.acad-main p{color:#D5DAEA}
+.facts{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:#F4F2EE!important}
+.facts svg{width:16px;height:16px;flex:none}
+.acad-ill{display:block;width:100%;height:auto}
+.ill-port{align-self:end;max-height:240px}
+.prog{grid-column:1/-1;border-top:1px solid #3A4466;margin-top:8px}
+.prog summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:16px 0 2px;font-weight:600;font-size:16px}
+.prog summary::-webkit-details-marker{display:none}
+.prog summary::after{content:"+";font-size:24px;font-weight:400;line-height:1}
+.prog[open] summary::after{content:"\2212"}
+.prog summary:focus-visible{outline:2px solid var(--saffron);outline-offset:4px}
+.prog-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:18px}
+.prog h3{font-family:var(--font);font-size:15px;font-weight:600;letter-spacing:0;color:var(--saffron);margin-bottom:8px}
+.prog ol{margin:0;padding-left:22px;display:grid;gap:6px;color:#F4F2EE}
+.tools-incl{margin-top:16px;font-size:15px}
+.acad-next{background:var(--surface-2);border:1px solid var(--line);padding:clamp(24px,2.6vw,34px);display:flex;flex-direction:column;gap:14px;scroll-margin-top:96px}
+.acad-next .status{color:var(--soft)}
+.ill-books{width:180px;margin:4px 0}
+.acad-next h2{font-size:clamp(26px,2.4vw,32px);line-height:1.05}
+.acad-next p{color:var(--muted);font-size:16px}
+.alert-form{display:grid;gap:10px;margin-top:auto;padding-top:6px}
+.alert-form label{font-size:14px}
+.alert-form input{background:#fff}
+.alert-form .note{font-size:13px}
+.btn-navy{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);justify-content:center;white-space:normal;text-align:center}
+.btn-navy:hover{background:var(--accent);color:#F4F2EE}
+.hp{position:absolute;left:-9999px}
+.acad-ask{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:16px;color:var(--muted)}
+.acad-ask a{color:var(--ink);font-weight:600;text-underline-offset:4px;margin-left:6px}
+@media (max-width:900px){
+  .acad-grid{grid-template-columns:1fr}
+  .acad-count{display:block}
+  .acad-main{grid-template-columns:1fr}
+  .ill-port{order:-1;width:140px;max-height:90px;justify-self:end;margin:-8px 0 -34px}
+  .acad-intro{padding-block:32px 20px}
+  .acad-intro h1{font-size:34px}
+  .acad-intro p{font-size:17px}
+  .acad-main-txt{gap:12px}
+  .acad-main h2{font-size:30px}
+  .ill-books{width:140px}
+  .prog-cols{grid-template-columns:1fr}
+}
+
 /* pied de page */
 footer{margin-top:24px;background:var(--band);color:var(--band-ink);position:relative;overflow:hidden;
   --logo-ink:#F4F2EE;--logo-ring:#E0A526;--logo-leaf:#D5DAEA;--logo-sub:#AEB3C2}
@@ -454,34 +512,84 @@ footer .base > span:last-child{display:flex;gap:24px}
 
 <!-- ===================== ACADÉMIE ===================== -->
 <section class="page" data-page="academie">
-  <div class="subhero"><div class="wrap">
-    <h1 style="margin-top:16px"><span class="fr">Des parcours courts pour passer de la réglementation à l'action.</span><span class="en">Short learning paths to move from regulation to action.</span></h1>
-    <p><span class="fr">L'initiative pédagogique de ReFrame 4Impact. Chaque parcours explique une réglementation ou un outil de la durabilité, avec des exemples concrets et un auto-diagnostic à la fin.</span><span class="en">ReFrame 4Impact's learning initiative. Each path explains a sustainability regulation or tool, with practical examples and a self-assessment at the end.</span></p>
+  <div class="subhero acad-intro"><div class="wrap">
+    <h1><span class="fr">L'Académie 4Impact</span><span class="en">The 4Impact Academy</span></h1>
+    <p><span class="fr">Des parcours courts et interactifs pour comprendre les enjeux de durabilité et passer à l'action.</span><span class="en">Short, interactive learning paths to understand sustainability issues and take action.</span></p>
+    <p class="acad-count"><span class="fr">1 parcours disponible, <a href="#a-venir">d'autres en préparation</a></span><span class="en">1 path available, <a href="#a-venir">more in preparation</a></span></p>
   </div></div>
-  <div class="block" style="padding-top:8px"><div class="wrap grid2">
-    <div class="course">
-      <span class="tag"><span class="fr">Disponible</span><span class="en">Available</span></span>
-      <h3><span class="fr">CBAM : le parcours exportateurs</span><span class="en">CBAM: the exporter path</span></h3>
-      <p><span class="fr">Pour les exportateurs marocains vers l'Union européenne.</span><span class="en">For Moroccan exporters to the European Union.</span></p>
-      <p><strong><span class="fr">L'essentiel (≈ 25 min)</span><span class="en">Essentials (≈ 25 min)</span></strong><br><span class="fr">Le CBAM en 10 minutes<br>Suis-je concerné ?<br>Combien ça coûte à mon client ?<br>Auto-diagnostic en 6 questions</span><span class="en">CBAM in 10 minutes<br>Am I in scope?<br>What does it cost my customer?<br>6-question self-assessment</span></p>
-      <p><strong><span class="fr">Pour approfondir (≈ 1 h 30)</span><span class="en">Going further (≈ 1 h 30)</span></strong><br><span class="fr">Le modèle de communication UE<br>Calculer vos émissions<br>Valeurs par défaut et vérification<br>Le Maroc face au CBAM</span><span class="en">The EU communication template<br>Calculating your emissions<br>Default values and verification<br>Morocco and CBAM</span></p>
-      <div class="meta"><span><span class="fr">8 étapes</span><span class="en">8 steps</span></span><span><span class="fr">Quiz</span><span class="en">Quiz</span></span><span><span class="fr">Calculateur</span><span class="en">Calculator</span></span><span><span class="fr">Auto-diagnostic</span><span class="en">Self-assessment</span></span></div>
-      <div><a class="btn btn-primary" href="https://academie.reframe4impact.com/" target="_blank" rel="noopener"><span class="fr">Commencer le parcours</span><span class="en">Start the path</span> <span class="arr">→</span></a></div>
+  <div class="block acad-grid-wrap"><div class="wrap">
+    <div class="acad-grid">
+      <article class="acad-main">
+        <div class="acad-main-txt">
+          <p class="status"><i aria-hidden="true"></i><span class="fr">Disponible</span><span class="en">Available</span></p>
+          <h2><span class="fr">Le CBAM pour les exportateurs</span><span class="en">CBAM for exporters</span></h2>
+          <p><span class="fr">Vous exportez du Maroc vers l'Union européenne&nbsp;? Découvrez si vos produits sont concernés et estimez le coût pour vos clients.</span><span class="en">Exporting from Morocco to the European Union? Find out whether your products are in scope and estimate the cost for your customers.</span></p>
+          <p class="facts"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 4.5V8l2.5 1.5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span class="fr">L'essentiel en 25 min, autodiagnostic inclus</span><span class="en">Essentials in 25 min, self-assessment included</span></p>
+          <div><a class="btn btn-primary btn-start" href="https://academie.reframe4impact.com/" target="_blank" rel="noopener"><span class="fr">Commencer le parcours</span><span class="en">Start the path</span></a></div>
+        </div>
+        <svg class="acad-ill ill-port" viewBox="0 0 320 230" aria-hidden="true" fill="none" stroke-linecap="square">
+          <g stroke="#C3C9DE" stroke-width="1.4">
+            <path d="M246 196V36M286 196V36M246 60l40 30M286 60l-40 30M246 100l40 30M286 100l-40 30M246 140l40 30M286 140l-40 30"/>
+            <path d="M120 36H316M120 36l126 -22M316 36l-30 -22h-40"/>
+            <path d="M8 196h120M14 206h40M80 206h60M190 210h60M270 204h44"/>
+            <path d="M22 168h196l-20 28H42z"/>
+            <path d="M178 168v-34h30v34M184 142h18M184 152h18"/>
+            <path d="M38 168v-22h34v22M72 168v-22h34v22M106 168v-22h34v22M55 146v-20h34v20M89 146v-20h34v20"/>
+          </g>
+          <g stroke="#E0A526" stroke-width="1.6">
+            <path d="M150 30h22v12h-22zM161 42v52"/>
+            <path d="M144 94h34v18h-34z" fill="#E0A526" fill-opacity=".9"/>
+            <path d="M140 168v-22h34v22" fill="#E0A526" fill-opacity=".25"/>
+          </g>
+        </svg>
+        <details class="prog">
+          <summary><span class="fr">Voir le programme en 8 étapes</span><span class="en">See the 8-step programme</span></summary>
+          <div class="prog-cols">
+            <div>
+              <h3><span class="fr">L'essentiel, environ 25 min</span><span class="en">Essentials, about 25 min</span></h3>
+              <ol>
+                <li><span class="fr">Le CBAM en 10 minutes</span><span class="en">CBAM in 10 minutes</span></li>
+                <li><span class="fr">Suis-je concerné ?</span><span class="en">Am I in scope?</span></li>
+                <li><span class="fr">Combien ça coûte à mon client ?</span><span class="en">What does it cost my customer?</span></li>
+                <li><span class="fr">Autodiagnostic en 6 questions</span><span class="en">6-question self-assessment</span></li>
+              </ol>
+            </div>
+            <div>
+              <h3><span class="fr">Pour approfondir, environ 1 h 30</span><span class="en">Going further, about 1 h 30</span></h3>
+              <ol start="5">
+                <li><span class="fr">Le modèle de communication UE</span><span class="en">The EU communication template</span></li>
+                <li><span class="fr">Calculer vos émissions</span><span class="en">Calculating your emissions</span></li>
+                <li><span class="fr">Valeurs par défaut et vérification</span><span class="en">Default values and verification</span></li>
+                <li><span class="fr">Le Maroc face au CBAM</span><span class="en">Morocco and CBAM</span></li>
+              </ol>
+            </div>
+          </div>
+          <p class="tools-incl"><span class="fr">Outils inclus : quiz, calculateur et autodiagnostic.</span><span class="en">Tools included: quiz, calculator and self-assessment.</span></p>
+        </details>
+      </article>
+      <article class="acad-next" id="a-venir">
+        <p class="status"><span class="fr">En préparation</span><span class="en">In preparation</span></p>
+        <svg class="acad-ill ill-books" viewBox="0 0 200 120" aria-hidden="true" fill="none" stroke-linecap="square">
+          <g stroke="#1F2226" stroke-width="1.4">
+            <path d="M30 102h140v-18H30zM36 84v18M164 84v18"/>
+            <path d="M44 84h120v-18H44zM50 66v18M158 66v18"/>
+            <path d="M36 66h116v-18H36zM42 48v18M146 48v18"/>
+            <path d="M14 108h172"/>
+          </g>
+          <path d="M120 48v34l7-6 7 6V48" stroke="#E0A526" stroke-width="1.6" fill="#E0A526" fill-opacity=".85"/>
+        </svg>
+        <h2><span class="fr">D'autres parcours arrivent</span><span class="en">More paths on the way</span></h2>
+        <p><span class="fr">L'Académie s'enrichit de nouveaux parcours sur les enjeux de durabilité des entreprises marocaines. Recevez un e-mail dès leur publication.</span><span class="en">The Academy is adding new paths on the sustainability issues facing Moroccan companies. Get an email as soon as they are published.</span></p>
+        <form class="alert-form" name="alertes-academie" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="alertes-academie">
+          <p class="hp"><label>Ne pas remplir <input name="bot-field"></label></p>
+          <label for="a-email"><span class="fr">Votre e-mail</span><span class="en">Your email</span><input id="a-email" name="email" type="email" autocomplete="email" required></label>
+          <button class="btn btn-navy" type="submit"><span class="fr">Me prévenir dès leur publication</span><span class="en">Notify me when they launch</span></button>
+          <p class="note"><span class="fr">Uniquement pour vous annoncer les nouveaux parcours.</span><span class="en">Only used to announce new paths.</span></p>
+        </form>
+      </article>
     </div>
-    <div class="course soon">
-      <span class="soon-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter"><path d="M5 3h14M5 21h14M7 3v3l5 6-5 6v3M17 3v3l-5 6 5 6v3"/><path d="M9 21l3-3.5 3 3.5z" fill="currentColor" stroke="none"/></svg></span>
-      <h3><span class="fr">D'autres parcours arrivent</span><span class="en">More paths on the way</span></h3>
-      <a class="btn btn-ghost" href="#contact"><span class="fr">Être informé</span><span class="en">Get notified</span></a>
-    </div>
-  </div></div>
-  <div class="block"><div class="wrap">
-    <div class="acad-band" style="grid-template-columns:1fr">
-      <div style="display:grid;gap:14px">
-        <h2><span class="fr">Le Pack Cap CBAM, puis un accompagnement sur mesure.</span><span class="en">The Cap CBAM Pack, then tailored support.</span></h2>
-        <p><span class="fr">Pour passer à l'action : une fiche de cadrage personnalisée, une feuille de route à 90 jours et un échange de 30 minutes. Pour aller plus loin, un accompagnement sur mesure.</span><span class="en">To take action: a personalised scoping sheet, a 90-day roadmap and a 30-minute call. To go further, tailored support.</span></p>
-        <div><a class="btn btn-primary" href="#contact"><span class="fr">En parler</span><span class="en">Let's talk</span> <span class="arr">→</span></a></div>
-      </div>
-    </div>
+    <p class="acad-ask"><span class="fr">Une question sur votre situation&nbsp;?</span><span class="en">A question about your situation?</span> <a href="https://calendly.com/contact-reframe4impact/30min" target="_blank" rel="noopener"><span class="fr">Parlons-en</span><span class="en">Let's talk</span></a></p>
   </div></div>
 </section>
 

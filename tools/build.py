@@ -93,7 +93,8 @@ def fix_links(node, lang):
     for a in node.find_all("a", href=True):
         h = a["href"]
         if h.startswith("#"):
-            a["href"] = url(lang, h[1:] or "accueil")
+            try: a["href"] = url(lang, h[1:] or "accueil")
+            except KeyError: pass  # ancre interne à la page (ex. #a-venir)
 
 def build_page(pid, lang, slug_fr, slug_en, title):
     soup = BeautifulSoup(raw, "lxml")
@@ -111,7 +112,7 @@ def build_page(pid, lang, slug_fr, slug_en, title):
         new.append(a)
     langbox.replace_with(new)
     # formulaire de contact réel (Netlify Forms)
-    form = section.find("form")
+    form = section.find("form", id="form")
     if form:
         form.attrs = {"class": ["ccard"], "id": "form", "name": "contact", "method": "POST",
                       "action": url(lang, "contact") + "merci/", "data-netlify": "true",
@@ -128,6 +129,9 @@ def build_page(pid, lang, slug_fr, slug_en, title):
         if ok: ok.decompose()
         note = BeautifulSoup('<p class="note"><span class="fr">Vos informations servent uniquement à vous répondre.</span><span class="en">Your details are only used to reply to you.</span></p>', "html.parser")
         form.append(note)
+    # alertes « nouveaux parcours » de l'Académie (Netlify Forms)
+    af = section.find("form", attrs={"name": "alertes-academie"})
+    if af: af["action"] = url(lang, "academie") + "merci/"
     for el in (header, footer, section):
         localise(el, lang); fix_links(el, lang)
     for a in header.select("nav.main a"):
@@ -201,6 +205,8 @@ def simple(lang, path, title, h1, p, cta_href, cta, pid=None, desc=None):
     open(OUT + path, "w", encoding="utf-8").write(str(s))
 simple("fr", url("fr","contact")+"merci/index.html", "Message envoyé · ReFrame 4Impact", "Merci, votre message est bien parti.", "<p>Nous vous répondons au plus vite. Vous pouvez aussi réserver directement un échange de 30 minutes.</p>", CAL, "Réserver un échange")
 simple("en", url("en","contact")+"merci/index.html", "Message sent · ReFrame 4Impact", "Thank you, your message has been sent.", "<p>We will get back to you shortly. You can also book a 30-minute call directly.</p>", CAL, "Book a call")
+simple("fr", url("fr","academie")+"merci/index.html", "Inscription enregistrée · ReFrame 4Impact", "Merci, c'est noté.", "<p>Vous recevrez un e-mail dès la publication d'un nouveau parcours de l'Académie.</p>", "https://academie.reframe4impact.com/", "Commencer le parcours CBAM")
+simple("en", url("en","academie")+"merci/index.html", "You're on the list · ReFrame 4Impact", "Thank you, you're on the list.", "<p>We will email you as soon as a new Academy path is published.</p>", "https://academie.reframe4impact.com/", "Start the CBAM path")
 simple("fr", "/404.html", "Page introuvable · ReFrame 4Impact", "Cette page n'existe pas.", "<p>Le lien est peut-être ancien. Repartez de l'accueil.</p>", "/fr/", "Retour à l'accueil")
 
 ICE = "003811145000080"
@@ -211,12 +217,12 @@ legal_fr = f"""<div class="legal"><h2>Éditeur du site</h2><p>ReFrame 4Impact, s
 legal_en = f"""<div class="legal"><h2>Publisher</h2><p>ReFrame 4Impact, single-member limited liability company (SARL AU) with a share capital of MAD 100,000<br>Registered office: 5 rue Daraa, Résidence Fatima Zahra, Appt 5, Agdal, Rabat, Morocco (domiciled with Logic Accounting SARL)<br>Rabat Trade Register (RC) no. 191093<br>ICE: {ICE}<br>Publication manager: the management of ReFrame 4Impact<br>Contact: contact@reframe4impact.com</p>
 <h2>Hosting</h2><p>{NETLIFY.replace('États-Unis','USA')}</p>
 <h2>Intellectual property</h2><p>The text, logo and graphics on this site belong to ReFrame 4Impact. Reproduction without written permission is prohibited.</p></div>"""
-priv_fr = """<div class="legal"><h2>Données collectées</h2><p>Quand vous utilisez le formulaire de contact, nous recevons votre nom, votre organisation, votre email, le sujet choisi et votre message. Ce site n'utilise pas de cookies de mesure d'audience ni de publicité.</p>
+priv_fr = """<div class="legal"><h2>Données collectées</h2><p>Quand vous utilisez le formulaire de contact, nous recevons votre nom, votre organisation, votre email, le sujet choisi et votre message. Quand vous demandez à être prévenu des nouveaux parcours de l'Académie, nous recevons seulement votre email, utilisé pour vous les annoncer. Ce site n'utilise pas de cookies de mesure d'audience ni de publicité.</p>
 <h2>Utilisation</h2><p>Ces informations servent uniquement à répondre à votre demande. Elles ne sont ni vendues ni partagées à des fins commerciales.</p>
 <h2>Prestataires</h2><p>Les messages du formulaire sont reçus via Netlify, notre hébergeur. La prise de rendez-vous se fait sur Calendly, qui applique sa propre politique de confidentialité.</p>
 <h2>Conservation</h2><p>Nous conservons vos messages le temps nécessaire pour traiter votre demande et assurer le suivi de notre échange.</p>
 <h2>Vos droits</h2><p>Vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant à contact@reframe4impact.com, conformément à la loi marocaine 09-08 et au RGPD.</p></div>"""
-priv_en = """<div class="legal"><h2>Data we collect</h2><p>When you use the contact form, we receive your name, organization, email, chosen topic and message. This site uses no analytics or advertising cookies.</p>
+priv_en = """<div class="legal"><h2>Data we collect</h2><p>When you use the contact form, we receive your name, organization, email, chosen topic and message. When you ask to hear about new Academy paths, we only receive your email, used to announce them. This site uses no analytics or advertising cookies.</p>
 <h2>How we use it</h2><p>This information is only used to reply to your request. It is never sold or shared for marketing purposes.</p>
 <h2>Service providers</h2><p>Form messages are received through Netlify, our hosting provider. Call booking happens on Calendly, which applies its own privacy policy.</p>
 <h2>Retention</h2><p>We keep your messages for as long as needed to handle your request and follow up on our conversation.</p>
