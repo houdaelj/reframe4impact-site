@@ -27,6 +27,21 @@ URL = "https://reframe4impact.com/fr/reglementations/"
 e = html.escape
 
 
+# Édition d'origine de la cartographie (M2 « Le relevé ») : le reste du site est passé à la piste D le 22/12.
+ROUTE = """<style>
+:root{--paper:#E8E5DF;--surface:#F1EEE9;--surface-2:#F7F5F1;--line:#C9C4BA;--accent:#1B2A5E;--accent-ink:#F1EEE9;
+--btn-bg:#1B2A5E;--btn-ink:#F1EEE9;--btn-hover:#14204A;--orange:#D9622B;--band:#1F2226;--band-ink:#E8E5DF;--band-soft:#B9BCC2;--band-line:#3A3D42;
+--logo-ring:#C9B79A;--logo-leaf:#1B2A5E;--font:"Familjen Grotesk","Helvetica Neue",Arial,system-ui,sans-serif;--serif:var(--font)}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em}
+footer{--logo-ink:#E8E5DF;--logo-ring:#C9B79A;--logo-leaf:#AEB9DE;--logo-sub:#B9BCC2}
+.ft-claim em{color:#AEB9DE}
+.acad-band{background:var(--band);color:var(--band-ink);border:0}
+.acad-band p{color:#C9CCD1}
+.acad-band .btn-primary{--btn-bg:#E8E5DF;--btn-ink:#1F2226;--btn-hover:#fff}
+.acad-band .btn-ghost{color:#E8E5DF;box-shadow:inset 0 0 0 1px #E8E5DF}
+footer .btn-primary{--btn-bg:#E8E5DF;--btn-ink:#1F2226;--btn-hover:#fff}
+</style>"""
+
 def main_html(d):
     statuts = d["statuts"]
     noscript = "".join(
@@ -94,7 +109,10 @@ def build():
     out = out.replace('<a aria-current="page" class="acad" href="/fr/academie/">', '<a class="acad" href="/fr/academie/">')
     out = out.replace('<a href="/fr/reglementations/">Réglementations</a>', '<a aria-current="page" href="/fr/reglementations/">Réglementations</a>', 1)
     out = out.replace('<link rel="stylesheet" href="/assets/style.css">',
-                      f'<link rel="stylesheet" href="/assets/style.css">\n<link rel="stylesheet" href="/assets/reglementations/carto.css?v={e(d["version"])}">')
+                      f'<link rel="stylesheet" href="/assets/style.css">\n<link rel="stylesheet" href="/assets/reglementations/carto.css?v={e(d["version"])}">\n{ROUTE}')
+    # la cartographie garde la maquette d'origine (M2, outremer, Familjen Grotesk), à la demande de Houda (22/12)
+    out = out.replace("family=Archivo:wdth,wght@62..125,400..800&", "family=Familjen+Grotesk:wght@400;500;600;700&")
+    out = out.replace('<meta name="theme-color" content="#FEFDFB">', '<meta name="theme-color" content="#E8E5DF">')
     out = out.replace('<script src="/assets/site.js" defer></script>',
                       f'<script src="/assets/site.js" defer></script>\n<script src="/assets/reglementations/carto.js?v={e(d["version"])}" defer></script>')
     OUT.parent.mkdir(parents=True, exist_ok=True)

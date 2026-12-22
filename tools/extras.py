@@ -2,7 +2,7 @@ import re,sys
 OUT=sys.argv[1]; DEFS=sys.argv[2]; DOMAIN="https://reframe4impact.com"
 d=open(DEFS).read()
 mark=re.search(r'<symbol id="r4i-mark" viewBox="([^"]*)">(.*?)</symbol>',d,re.S)
-fav=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="{mark.group(1)}"><style>.p-frame,.p-four{{fill:none;stroke:#1F2226}}.p-ring{{fill:#C9B79A}}.p-leaf{{fill:#1B2A5E}}@media (prefers-color-scheme:dark){{.p-frame,.p-four{{stroke:#fff}}.p-ring{{fill:#C9B79A}}.p-leaf{{fill:#AEB9DE}}}}</style>{mark.group(2)}</svg>'''
+fav=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="{mark.group(1)}"><style>.p-frame,.p-four{{fill:none;stroke:#1F2226}}.p-ring{{fill:#E0A526}}.p-leaf{{fill:#141D36}}@media (prefers-color-scheme:dark){{.p-frame,.p-four{{stroke:#fff}}.p-ring{{fill:#E0A526}}.p-leaf{{fill:#D5DAEA}}}}</style>{mark.group(2)}</svg>'''
 open(OUT+'/assets/favicon.svg','w').write(fav)
 open(OUT+'/index.html','w').write('''<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>ReFrame 4Impact</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">

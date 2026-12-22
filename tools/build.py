@@ -45,7 +45,7 @@ def head_meta(lang, title, desc, page_url):
 <meta property="og:image:height" content="627">
 <meta property="og:image:alt" content="{OG_ALT[lang]}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#E8E5DF">
+<meta name="theme-color" content="#FEFDFB">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">"""
@@ -149,7 +149,7 @@ def build_page(pid, lang, slug_fr, slug_en, title):
 {head_meta(lang, title, desc, alt[lang])}{jsonld}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
