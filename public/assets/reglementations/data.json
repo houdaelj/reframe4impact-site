@@ -1,6 +1,6 @@
 {
- "version": "2026-12-17",
- "verifie": "17 décembre 2026",
+ "version": "2026-12-22c",
+ "verifie": "22 décembre 2026",
  "regulateurs": [
   {
    "id": "ammc",
@@ -144,6 +144,7 @@
  "statuts": {
   "force": "Obligatoire, en vigueur",
   "avenir": "Adopté, application à venir",
+  "accord": "Accord provisoire, adoption formelle en attente",
   "prep": "En préparation",
   "vol": "Volontaire ou appui"
  },
@@ -627,7 +628,7 @@
    "id": "ma-49-17",
    "j": "MA",
    "y": 2020,
-   "s": "prep",
+   "s": "avenir",
    "r": [
     "etat"
    ],
@@ -654,7 +655,7 @@
    "n": "Évaluation environnementale",
    "titre": "Loi n° 49-17 relative à l'évaluation environnementale",
    "ref": "Remplace la loi n° 12-03 sur les études d'impact",
-   "d": "Promulguée en 2020 (Bulletin officiel 2022), elle remplace la loi 12-03 sur les études d'impact et ajoute l'évaluation stratégique et l'audit des unités industrielles existantes. Elle ne s'applique pleinement qu'après publication de ses décrets, encore en cours de validation fin 2025 : en attendant, la loi 12-03 et ses décrets restent la référence pour les études d'impact.",
+   "d": "Promulguée en 2020 (Bulletin officiel n° 6908 du 13 août 2020), elle remplacera la loi 12-03 sur les études d'impact et ajoute l'évaluation stratégique et l'audit des unités industrielles existantes. Ses décrets d'application, mis en consultation en 2023, n'étaient toujours pas publiés en novembre 2026 : en attendant, la loi 12-03 et ses décrets restent la référence pour les études d'impact.",
    "qui": "Les porteurs de projets industriels, agricoles ou d'infrastructure listés par les textes d'application, et les unités existantes sans évaluation environnementale.",
    "obl": [
     "Étude d'impact sur l'environnement avant autorisation des projets listés ; notice d'impact pour les petits projets.",
@@ -675,6 +676,10 @@
     {
      "t": "Fiche UNEP LEAP",
      "u": "https://leap.unep.org/en/countries/ma/national-legislation/loi-ndeg-49-17-relative-levaluation-environnementale"
+    },
+    {
+     "t": "Projets de décrets d'application, Aujourd'hui le Maroc (03/05/2023)",
+     "u": "https://aujourdhui.ma/societe/les-details-des-3-projets-de-decret-sur-levaluation-environnementale"
     }
    ],
    "impact": "direct",
@@ -1100,20 +1105,33 @@
    ],
    "impact": "indirect",
    "n": "ACAPS : climat chez les assureurs",
-   "titre": "Intégration des risques climatiques par les entreprises d'assurance (ACAPS)",
-   "ref": "Texte de référence à confirmer auprès de l'ACAPS",
-   "d": "Depuis 2024, les assureurs doivent intégrer formellement les périls climatiques dans leur gouvernance, selon la presse ; le texte de référence reste à confirmer auprès de l'ACAPS.",
+   "titre": "Instruction de l'ACAPS n° P.IN.04/2023 du 20 décembre 2023 relative à la gestion des risques financiers liés au changement climatique et à l'environnement",
+   "ref": "Instruction P.IN.04/2023, en vigueur depuis janvier 2024",
+   "d": "Depuis janvier 2024, les entreprises d'assurance et de réassurance doivent gérer les risques financiers liés au climat et à l'environnement. La mise en œuvre est progressive : d'abord la gouvernance, la politique de gestion de ces risques, la formation et la sensibilisation. Fin 2025, l'ACAPS a ajouté un module climat et cyber à ses outils de contrôle.",
    "qui": "Entreprises d'assurance et de réassurance.",
-   "note": "Texte de référence non identifié : à confirmer.",
+   "note": "",
    "src": [
     {
-     "t": "Hespress",
-     "u": "https://fr.hespress.com/470829-470829.html"
+     "t": "ACAPS, rapport d'activité 2023",
+     "u": "https://acaps.ma/sites/default/files/2024-12/acaps_ra2023_fr-compressed_0.pdf"
+    },
+    {
+     "t": "Le Matin, supervision climat et cyber (08/12/2025)",
+     "u": "https://lematin.ma/economie/assurances-acaps-renforce-sa-supervision-des-risques-climatiques-et-cyber/317794"
     }
    ],
-   "dates": [],
+   "dates": [
+    {
+     "d": "2024-01-01",
+     "l": "Entrée en vigueur de l'instruction P.IN.04/2023"
+    }
+   ],
    "exp": "",
-   "obl": [],
+   "obl": [
+    "Intégrer les risques climatiques et environnementaux au système de gouvernance et de gestion des risques.",
+    "Adopter une politique dédiée, former et sensibiliser les équipes.",
+    "Préparer les volets quantitatifs, appliqués ensuite de façon progressive."
+   ],
    "sous": "Périls climatiques dans la gouvernance des assureurs"
   },
   {
@@ -1157,8 +1175,12 @@
    "exp": "Les grands distributeurs et industriels européens anticipent : attendez-vous à des audits sociaux et environnementaux plus fréquents.",
    "src": [
     {
-     "t": "Directive Omnibus I (EUR-Lex)",
-     "u": "https://eur-lex.europa.eu/eli/dir/2026/470/oj"
+     "t": "Directive CSDDD 2024/1760, version consolidée au 18/03/2026 (EUR-Lex)",
+     "u": "https://eur-lex.europa.eu/eli/dir/2024/1760/2026-03-18/fra"
+    },
+    {
+     "t": "Commission européenne, devoir de vigilance",
+     "u": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en?prefLang=fr"
     },
     {
      "t": "Latham & Watkins, publication au JO",
@@ -1388,27 +1410,35 @@
    "due": 2027,
    "n": "BAM 2/W/2025 : données des grands emprunteurs",
    "titre": "Directive de Bank Al-Maghrib n° 2/W/2025 sur la collecte de données climatiques auprès des grands emprunteurs",
-   "ref": "Délai de 24 mois (48 mois pour les filiales)",
-   "d": "Les banques collectent auprès de leurs grands emprunteurs des données sur leur exposition aux risques climatiques et les transmettent à Bank Al-Maghrib. Délai de 24 mois (48 pour les filiales) : vers janvier 2027 pour les banques et 2029 pour les filiales (calculé). Les grandes entreprises clientes recevront ces demandes de données.",
+   "ref": "Directive du 24 janvier 2025 ; délai de 24 mois (48 mois pour les filiales)",
+   "d": "Les banques collectent auprès de leurs grands emprunteurs des données sur leur exposition aux risques climatiques (physiques et de transition, dont les émissions) et les transmettent à Bank Al-Maghrib. Délai de 24 mois, 48 pour les filiales, à compter de la directive du 24 janvier 2025 : vers janvier 2027 pour les banques et janvier 2029 pour les filiales (dates calculées). Le seuil de « grand emprunteur » n'est pas publié.",
    "qui": "Banques, et leurs grands emprunteurs (entreprises) qui doivent fournir les données.",
    "obl": [
     "Pour l'entreprise emprunteuse : fournir à sa banque des données sur son exposition aux risques climatiques et ses émissions."
    ],
    "dates": [
     {
-     "d": "2027-01-01",
+     "d": "2027-01-24",
      "l": "Échéance pour les banques (calculée)"
     },
     {
-     "d": "2029-01-01",
+     "d": "2029-01-24",
      "l": "Échéance pour les filiales (calculée)"
     }
    ],
    "exp": "Un bilan carbone à jour vous permet de répondre à votre banque comme à vos clients européens.",
    "src": [
     {
-     "t": "Le360",
-     "u": "https://fr.le360.ma/economie/taxe-carbone-europeenne-le-secteur-bancaire-marocain-egalement-concerne_JBGTN3Z4YZA6RCRZ64GEOHI22Q/"
+     "t": "Bank Al-Maghrib, directive n° 2/W/2025 (PDF)",
+     "u": "https://www.bkam.ma/content/download/819118/8969317/DSB-Directive%20n%C2%B0%202.pdf"
+    },
+    {
+     "t": "Finances News (24/01/2025)",
+     "u": "https://fnh.ma/article/actualite-economique/secteur-bancaire-bam-maroc-climat-risque"
+    },
+    {
+     "t": "Greentimes (28/01/2025)",
+     "u": "https://greentimes.ma/blog/2025/01/28/risques-climatiques-bank-al-maghrib-publie-une-nouvelle-directive/"
     }
    ],
    "note": "",
@@ -1456,8 +1486,8 @@
   {
    "id": "ue-cbam-aval",
    "j": "UE",
-   "y": 2025,
-   "s": "prep",
+   "y": 2026,
+   "s": "accord",
    "r": [
     "ue"
    ],
@@ -1476,12 +1506,12 @@
    ],
    "n": "Extension du CBAM aux produits aval",
    "titre": "Proposition de règlement COM(2025) 989 étendant le CBAM aux produits en aval et renforçant la lutte contre le contournement",
-   "ref": "Procédure 2025/0419(COD), non adoptée",
-   "d": "Étendrait le CBAM à des produits transformés contenant beaucoup d'acier ou d'aluminium (pièces, composants, équipements) et ajouterait des règles anti-contournement.",
+   "ref": "Procédure 2025/0419(COD) : accord provisoire du 1er décembre 2026, adoption formelle en attente",
+   "d": "Accord provisoire entre le Parlement européen et le Conseil le 1er décembre 2026 : le CBAM s'étendra à 417 produits en aval contenant beaucoup d'acier ou d'aluminium (vis, boulons, fils, tubes, radiateurs, électroménager, mobilier métallique…) à partir du 1er janvier 2028, avec des règles anti-contournement renforcées. Le Parlement et le Conseil doivent encore l'adopter formellement.",
    "qui": "Fabricants de produits métalliques transformés exportés vers l'UE, y compris équipementiers.",
    "obl": [
-    "Si adoptée : mêmes obligations de données d'émissions que pour l'acier et l'aluminium bruts.",
-    "Liste exacte des produits à confirmer dans le texte final."
+    "Mêmes obligations de données d'émissions que pour l'acier et l'aluminium bruts, à partir du 1er janvier 2028.",
+    "Vérifier si vos codes douaniers figurent dans la liste des 417 produits, dès sa publication officielle."
    ],
    "dates": [
     {
@@ -1489,24 +1519,33 @@
      "l": "Orientation générale du Conseil"
     },
     {
-     "d": "2026-07-06",
-     "l": "Vote de la commission ENVI du Parlement"
+     "d": "2026-12-01",
+     "l": "Accord provisoire Parlement-Conseil"
+    },
+    {
+     "d": "2028-01-01",
+     "l": "Application aux 417 produits en aval"
     }
    ],
    "exp": "Les équipementiers automobiles et fabricants de pièces métalliques marocains pourraient entrer dans le champ.",
    "src": [
     {
-     "t": "CBAM Pulse, état des lieux 2026",
-     "u": "https://cbampulse.com/guides/state-of-cbam-2026"
+     "t": "Parlement européen, communiqué du 01/12/2026",
+     "u": "https://www.europarl.europa.eu/pdfs/news/expert/2026/12/press_release/20261125IPR49090/20261125IPR49090_en.pdf"
     },
     {
-     "t": "Publicea, extension aval",
-     "u": "https://publicea.be/insights/cbam-definitive-phase-downstream-extension"
+     "t": "Conseil de l'UE, communiqué du 01/12/2026",
+     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/"
+    },
+    {
+     "t": "Commission européenne, IP/26/2634",
+     "u": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2634"
     }
    ],
    "impact": "direct",
    "note": "",
-   "sous": "Pièces et produits en acier ou aluminium"
+   "sous": "417 produits en acier ou aluminium dès 2028",
+   "due": 2028
   },
   {
    "id": "ue-ppwr",
@@ -1624,8 +1663,7 @@
     "etat"
    ],
    "p": [
-    "ind",
-    "exp"
+    "ind"
    ],
    "sect": [
     "tous"
@@ -1650,7 +1688,7 @@
      "l": "Mise en consultation publique"
     }
    ],
-   "exp": "Un prix du carbone payé au Maroc pourrait à terme être déduit du coût CBAM des importateurs européens : à suivre de près.",
+   "exp": "Les crédits carbone d'un marché sans obligation de réduction ne se déduisent pas du CBAM : seul un prix du carbone obligatoire effectivement payé compte (règlement d'exécution 2026/2498).",
    "src": [
     {
      "t": "TelQuel, enjeux de l'avant-projet (22/09/2026)",
@@ -1745,8 +1783,12 @@
     "Base légale, taux et secteurs à fixer par une loi de finances et ses textes d'application."
    ],
    "dates": [],
-   "exp": "Si le Maroc applique un prix du carbone, les importateurs européens pourront le déduire de leur facture CBAM : l'argent resterait au Maroc.",
+   "exp": "Si le Maroc applique un prix du carbone obligatoire, payé de la même façon sur les ventes locales et à l'export, les importateurs européens pourront le déduire de leur facture CBAM, sur preuve certifiée (règlement d'exécution 2026/2498) : l'argent resterait au Maroc.",
    "src": [
+    {
+     "t": "Commission européenne, règles de déduction du prix carbone payé hors UE (16/11/2026)",
+     "u": "https://taxation-customs.ec.europa.eu/news/cbam-commission-adopts-rules-recognition-carbon-prices-paid-non-eu-countries-2026-11-16_en"
+    },
     {
      "t": "Le Desk (10/11/2026)",
      "u": "https://ledesk.ma/2026/11/10/bruxelles-confirme-des-echanges-avec-le-maroc-sur-sa-taxe-carbone-aux-frontieres/"
@@ -1778,7 +1820,8 @@
    "p": [
     "ban",
     "cot",
-    "ind"
+    "ind",
+    "pme"
    ],
    "sect": [
     "tous"
@@ -1792,7 +1835,7 @@
    "titre": "Taxonomie financière verte du Maroc",
    "ref": "Consultation publique close le 31 juillet 2026",
    "d": "Référentiel des activités « vertes » (atténuation et adaptation), porté par le ministère des Finances, Bank Al-Maghrib, l'AMMC, l'ACAPS et le ministère de la Transition énergétique. Consultation publique close le 31 juillet 2026, texte en finalisation.",
-   "qui": "Banques, assureurs, émetteurs et entreprises qui cherchent un financement vert.",
+   "qui": "Banques, assureurs et investisseurs d'abord ; les entreprises, PME comprises, indirectement quand elles demandent un financement vert.",
    "dates": [
     {
      "d": "2026-07-31",

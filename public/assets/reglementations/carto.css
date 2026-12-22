@@ -271,3 +271,4 @@ button.rg-box:hover{box-shadow:inset 0 0 0 1.5px var(--green)}
 @media (prefers-reduced-motion:reduce){.rg-pc,.rg-mk,.rg-fiche,.chev{transition:none!important;animation:none!important}}
 .rg-markets.empty{margin-top:22px}
 .rg-pick{grid-column:1/-1;margin:0;font-size:15.5px;color:#3A4A82}
+.sw.accord{background:linear-gradient(90deg,#1B2A5E 50%,transparent 50%)}
