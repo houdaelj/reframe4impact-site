@@ -1,6 +1,57 @@
 [build]
   publish = "public"
 
+# Domaines secondaires (.ma, .fr, avec et sans www) : redirection permanente
+# vers le domaine principal. Ces règles doivent rester AVANT les autres.
+# Elles ne s'appliquent que si le domaine est ajouté en alias dans Netlify.
+[[redirects]]
+  from = "https://reframe4impact.ma/*"
+  to = "https://reframe4impact.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.reframe4impact.ma/*"
+  to = "https://reframe4impact.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://reframe4impact.fr/*"
+  to = "https://reframe4impact.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.reframe4impact.fr/*"
+  to = "https://reframe4impact.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://reframe4impact.ma/*"
+  to = "https://reframe4impact.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.reframe4impact.ma/*"
+  to = "https://reframe4impact.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://reframe4impact.fr/*"
+  to = "https://reframe4impact.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.reframe4impact.fr/*"
+  to = "https://reframe4impact.com/:splat"
+  status = 301
+  force = true
+
 # Visiteurs anglophones vers /en/, les autres vers /fr/
 [[redirects]]
   from = "/"
