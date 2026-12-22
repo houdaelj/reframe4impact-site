@@ -1,0 +1,1870 @@
+{
+ "version": "2026-12-17",
+ "verifie": "17 décembre 2026",
+ "regulateurs": [
+  {
+   "id": "ammc",
+   "n": "AMMC",
+   "s": "Marché des capitaux"
+  },
+  {
+   "id": "bam",
+   "n": "Bank Al-Maghrib",
+   "s": "Banque centrale"
+  },
+  {
+   "id": "etat",
+   "n": "État marocain",
+   "s": "Lois, décrets, climat, fiscalité"
+  },
+  {
+   "id": "cgem",
+   "n": "CGEM",
+   "s": "Patronat"
+  },
+  {
+   "id": "acaps",
+   "n": "ACAPS",
+   "s": "Assurances"
+  },
+  {
+   "id": "ue",
+   "n": "Union européenne",
+   "s": "Marché d'export"
+  },
+  {
+   "id": "uk",
+   "n": "Royaume-Uni",
+   "s": "Marché d'export"
+  }
+ ],
+ "profils": [
+  {
+   "id": "cot",
+   "n": "Société cotée",
+   "s": "ou faisant appel public à l'épargne"
+  },
+  {
+   "id": "ban",
+   "n": "Banque ou assurance",
+   "s": "et leurs filiales"
+  },
+  {
+   "id": "ind",
+   "n": "Industriel",
+   "s": "site de production, gros consommateur d'énergie"
+  },
+  {
+   "id": "exp",
+   "n": "Exportateur",
+   "s": "vers l'UE ou le Royaume-Uni"
+  },
+  {
+   "id": "pme",
+   "n": "PME",
+   "s": "toutes tailles et secteurs"
+  }
+ ],
+ "secteurs": [
+  {
+   "code": "metaux",
+   "nom": "Acier, aluminium et métaux"
+  },
+  {
+   "code": "ciment",
+   "nom": "Ciment et matériaux"
+  },
+  {
+   "code": "engrais",
+   "nom": "Engrais et chimie"
+  },
+  {
+   "code": "agro",
+   "nom": "Agriculture et agroalimentaire"
+  },
+  {
+   "code": "peche",
+   "nom": "Pêche et produits de la mer"
+  },
+  {
+   "code": "textile",
+   "nom": "Textile, habillement et cuir"
+  },
+  {
+   "code": "auto",
+   "nom": "Automobile et équipementiers"
+  },
+  {
+   "code": "aero",
+   "nom": "Aéronautique"
+  },
+  {
+   "code": "elec",
+   "nom": "Électronique, câbles et batteries"
+  },
+  {
+   "code": "emballage",
+   "nom": "Emballage, papier et plastique"
+  },
+  {
+   "code": "energie",
+   "nom": "Énergie et hydrogène"
+  },
+  {
+   "code": "bois",
+   "nom": "Bois et ameublement"
+  },
+  {
+   "code": "services",
+   "nom": "Services, finance et tourisme"
+  }
+ ],
+ "themes": [
+  {
+   "code": "climat",
+   "nom": "Climat et énergie"
+  },
+  {
+   "code": "environnement",
+   "nom": "Eau, air et déchets"
+  },
+  {
+   "code": "social",
+   "nom": "Social et droits humains"
+  },
+  {
+   "code": "gouvernance",
+   "nom": "Gouvernance et reporting"
+  },
+  {
+   "code": "produits",
+   "nom": "Produits et marchés"
+  }
+ ],
+ "statuts": {
+  "force": "Obligatoire, en vigueur",
+  "avenir": "Adopté, application à venir",
+  "prep": "En préparation",
+  "vol": "Volontaire ou appui"
+ },
+ "textes": [
+  {
+   "id": "ma-13-03",
+   "j": "MA",
+   "y": 2003,
+   "s": "force",
+   "r": [
+    "etat"
+   ],
+   "p": [
+    "ind"
+   ],
+   "sect": [
+    "metaux",
+    "ciment",
+    "engrais",
+    "agro",
+    "textile",
+    "auto",
+    "energie",
+    "emballage",
+    "bois"
+   ],
+   "themes": [
+    "environnement"
+   ],
+   "n": "Pollution de l'air",
+   "titre": "Loi n° 13-03 relative à la lutte contre la pollution de l'air",
+   "ref": "Dahir n° 1-03-61 de 2003 ; décret n° 2-09-631 (valeurs limites d'émission)",
+   "d": "Interdit de dépasser les valeurs limites de rejet dans l'air et oblige les exploitants à prévenir et réduire leurs émissions polluantes.",
+   "qui": "Toute installation qui rejette des polluants dans l'air (sources fixes industrielles, artisanales, agricoles).",
+   "obl": [
+    "Respecter les valeurs limites d'émission fixées par décret et arrêtés sectoriels.",
+    "Prendre les mesures de prévention et de réduction des émissions ; se soumettre aux contrôles.",
+    "Sanctions administratives et pénales en cas de dépassement."
+   ],
+   "dates": [],
+   "exp": "Données utiles pour les rubriques pollution (ESRS E2, VSME) demandées par les clients européens.",
+   "src": [
+    {
+     "t": "Texte officiel (Adala)",
+     "u": "https://adala.justice.gov.ma/api/uploads/2024/04/30/la%20lutte%20contre%20la%20pollution%20de%20l'air-1714463870018.pdf"
+    },
+    {
+     "t": "Décret 2-09-631, fiche UNEP LEAP",
+     "u": "https://leap.unep.org/en/countries/ma/national-legislation/decret-no-2-09-631-fixant-les-valeurs-limites-de-degagement"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Valeurs limites d'émission dans l'air"
+  },
+  {
+   "id": "ma-code-travail",
+   "j": "MA",
+   "y": 2004,
+   "s": "force",
+   "r": [
+    "etat"
+   ],
+   "p": [
+    "cot",
+    "ban",
+    "ind",
+    "pme"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "social"
+   ],
+   "n": "Code du travail",
+   "titre": "Loi n° 65-99 relative au Code du travail",
+   "ref": "Dahir n° 1-03-194 du 11 septembre 2003",
+   "d": "Fixe les règles de base du travail au Maroc : contrats, durée du travail, salaire minimum, âge minimum, santé et sécurité, représentation du personnel.",
+   "qui": "Tous les employeurs du secteur privé.",
+   "obl": [
+    "Âge minimum d'admission à l'emploi de 15 ans ; protections renforcées pour les mineurs.",
+    "Durée du travail, repos, salaire minimum, déclaration à la CNSS.",
+    "Santé et sécurité au travail ; comité de sécurité et d'hygiène dans les entreprises de 50 salariés et plus ; délégués du personnel."
+   ],
+   "dates": [],
+   "exp": "C'est la base des audits sociaux (amfori BSCI, SMETA, etc.) exigés par les distributeurs et marques européennes.",
+   "src": [
+    {
+     "t": "Texte officiel (Adala)",
+     "u": "https://adala.justice.gov.ma/api/uploads/2024/04/30/code%20du%20travail-1714463246806.pdf"
+    },
+    {
+     "t": "Version publiée par l'OIT",
+     "u": "https://www.ilo.org/dyn/travail/docs/447/Maroc%20-%20Code%20travail.pdf"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Conditions de travail, santé et sécurité"
+  },
+  {
+   "id": "cgem-rse",
+   "j": "MA",
+   "y": 2006,
+   "s": "vol",
+   "r": [
+    "cgem"
+   ],
+   "p": [
+    "cot",
+    "ban",
+    "ind",
+    "pme"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "gouvernance",
+    "social",
+    "environnement"
+   ],
+   "impact": "opportunite",
+   "n": "Charte et label RSE de la CGEM",
+   "titre": "Charte de responsabilité sociétale de la CGEM et label RSE",
+   "ref": "Charte adoptée en 2006 ; label attribué depuis 2007",
+   "d": "Charte en 9 axes adoptée en 2006 ; label attribué depuis 2007 pour trois ans, après évaluation par un tiers expert accrédité. 152 entreprises labellisées à juin 2026.",
+   "qui": "Toute entreprise membre de la CGEM qui souhaite faire reconnaître sa démarche RSE.",
+   "obl": [
+    "Démarche volontaire.",
+    "Évaluation par un tiers expert accrédité, label valable trois ans."
+   ],
+   "exp": "Un label reconnu rassure les acheteurs européens qui évaluent leurs fournisseurs.",
+   "src": [
+    {
+     "t": "Le Matin, 20 ans de la charte RSE",
+     "u": "https://lematin.ma/economie/cgem-celebre-les-20-ans-de-sa-charte-rse-a-casablanca/350899/amp"
+    }
+   ],
+   "dates": [],
+   "note": "",
+   "sous": "Démarche RSE labellisée, volontaire"
+  },
+  {
+   "id": "ma-28-00",
+   "j": "MA",
+   "y": 2006,
+   "s": "force",
+   "r": [
+    "etat"
+   ],
+   "p": [
+    "ind",
+    "pme"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "environnement"
+   ],
+   "n": "Gestion des déchets",
+   "titre": "Loi n° 28-00 relative à la gestion des déchets et à leur élimination",
+   "ref": "Dahir n° 1-06-153 du 22 novembre 2006, modifiée",
+   "d": "Organise la gestion des déchets ménagers, industriels et dangereux : tri, stockage, collecte, transport et élimination par des acteurs autorisés.",
+   "qui": "Tout producteur ou détenteur de déchets, en particulier de déchets industriels et dangereux.",
+   "obl": [
+    "Assurer ou faire assurer l'élimination de ses déchets dans des conditions qui protègent l'environnement.",
+    "Déchets dangereux : collecte et transport par des entreprises autorisées, traçabilité.",
+    "Importation, exportation et transit de déchets soumis à autorisation (décret n° 2-17-587)."
+   ],
+   "dates": [],
+   "exp": "La traçabilité des déchets nourrit les indicateurs d'économie circulaire demandés par les clients (ESRS E5, VSME).",
+   "src": [
+    {
+     "t": "Texte de la loi (copie publiée par l'Université Abdelmalek Essaâdi)",
+     "u": "https://mail.energetique.uae.ma/textes_envir/dechets/loi_28_00.pdf"
+    },
+    {
+     "t": "Décret 2-17-587 import/export de déchets (Adala)",
+     "u": "https://adala.justice.gov.ma/api/uploads/2025/10/28/D%C3%A9cret%20n%C2%B0%202-17-587%20du%202%20rabii%20II%201440%20(10%20d%C3%A9cembre%202018)%20fixant%20les%20conditions%20et%20les%20modalit%C3%A9s%20d'importation,%20d'exportation%20et%20de%20transit%20des%20d-1761640879531.pdf"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Tri, traçabilité et élimination des déchets"
+  },
+  {
+   "id": "ue-inn",
+   "j": "UE",
+   "y": 2010,
+   "s": "force",
+   "r": [
+    "ue"
+   ],
+   "p": [
+    "exp"
+   ],
+   "sect": [
+    "peche"
+   ],
+   "themes": [
+    "environnement",
+    "produits"
+   ],
+   "n": "Certificats de capture (pêche INN)",
+   "titre": "Règlement (CE) n° 1005/2008 contre la pêche illicite, non déclarée et non réglementée (INN), modifié par le règlement (UE) 2023/2842",
+   "ref": "Système numérique CATCH obligatoire",
+   "d": "Tout produit de la pêche maritime importé dans l'UE doit être accompagné d'un certificat de capture validé par l'État du pavillon. Depuis janvier 2026, il passe obligatoirement par le système numérique CATCH.",
+   "qui": "Exportateurs de produits de la mer vers l'UE et leurs importateurs.",
+   "obl": [
+    "Certificat de capture validé par les autorités marocaines pour chaque lot.",
+    "Saisie et transmission via le système CATCH de l'UE."
+   ],
+   "dates": [
+    {
+     "d": "2026-01-10",
+     "l": "Utilisation obligatoire de CATCH"
+    }
+   ],
+   "exp": "Condition d'accès au marché européen pour la filière halieutique.",
+   "src": [
+    {
+     "t": "Commission européenne, lancement de CATCH (12/01/2026)",
+     "u": "https://oceans-and-fisheries.ec.europa.eu/news/new-digital-certification-system-tackle-illegal-fishing-2026-01-12_en"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Certificat de capture pour les produits de la mer"
+  },
+  {
+   "id": "ma-47-09",
+   "j": "MA",
+   "y": 2011,
+   "s": "force",
+   "r": [
+    "etat"
+   ],
+   "p": [
+    "ind"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "climat"
+   ],
+   "n": "Efficacité énergétique et audit obligatoire",
+   "titre": "Loi n° 47-09 relative à l'efficacité énergétique et décret n° 2-17-746 relatif à l'audit énergétique obligatoire",
+   "ref": "Dahir n° 1-11-161 de 2011 ; décret de 2019",
+   "d": "Impose un audit énergétique périodique aux gros consommateurs d'énergie, réalisé par un organisme agréé, avec transmission annuelle des données de consommation.",
+   "qui": "Établissements industriels consommant plus de 1 500 tep par an ; tertiaire, tourisme, santé, commerce et transport au-delà de 500 tep par an. Exemption si un système de management de l'énergie est en place.",
+   "obl": [
+    "Faire réaliser un audit énergétique par un organisme agréé, tous les 5 ans.",
+    "Transmettre chaque année ses données de consommation d'énergie à l'AMEE.",
+    "Mettre en œuvre les recommandations pertinentes de l'audit."
+   ],
+   "dates": [
+    {
+     "d": "2019-12-01",
+     "l": "Début de l'obligation d'audit (annoncé)"
+    }
+   ],
+   "exp": "Les données d'énergie de l'audit alimentent directement le bilan carbone et les données CBAM.",
+   "src": [
+    {
+     "t": "Décret 2-17-746 (Adala)",
+     "u": "https://adala.justice.gov.ma/api/uploads/2025/10/21/D%C3%A9cret%20n%C2%B0%202-17-746%20%20%20relatif%20%C3%A0%20l'audit%20%C3%A9nerg%C3%A9tique%20obligatoire%20et%20aux%20organismes%20d'audit%20%C3%A9nerg%C3%A9tique-1761036561492.pdf"
+    },
+    {
+     "t": "TelQuel, seuils de l'audit (17/05/2019)",
+     "u": "https://telquel.ma/2019/05/17/un-audit-energetique-obligatoire-pour-les-entreprises-a-partir-de-decembre_1638916"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Audit énergétique des gros consommateurs"
+  },
+  {
+   "id": "ma-99-12",
+   "j": "MA",
+   "y": 2014,
+   "s": "force",
+   "r": [
+    "etat"
+   ],
+   "p": [
+    "cot",
+    "ban",
+    "ind",
+    "pme"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "environnement",
+    "climat",
+    "gouvernance"
+   ],
+   "n": "Charte de l'environnement",
+   "titre": "Loi-cadre n° 99-12 portant Charte nationale de l'environnement et du développement durable",
+   "ref": "Dahir n° 1-14-09 du 6 mars 2014",
+   "d": "Le texte socle du droit marocain de l'environnement. Il pose les principes (prévention, précaution, pollueur-payeur, responsabilité) que les lois sectorielles déclinent ensuite.",
+   "qui": "Toutes les entreprises, l'État, les collectivités et les établissements publics.",
+   "obl": [
+    "Prévenir et réparer les atteintes à l'environnement causées par son activité (responsabilité environnementale).",
+    "Respecter les lois sectorielles qui en découlent : évaluation environnementale, air, eau, déchets, énergie.",
+    "Intégrer le développement durable dans la gestion de l'entreprise (principe de responsabilité)."
+   ],
+   "dates": [
+    {
+     "d": "2014-03-20",
+     "l": "Publication au Bulletin officiel"
+    }
+   ],
+   "exp": "Utile pour structurer une politique environnementale crédible face aux questionnaires ESG des acheteurs européens.",
+   "src": [
+    {
+     "t": "Texte officiel (Adala, ministère de la Justice)",
+     "u": "https://adala.justice.gov.ma/api/uploads/2024/03/29/charte%20nationale%20de%20l'environnement%20et%20du%20d%C3%A9veloppement%20durable-1711711668038.pdf"
+    },
+    {
+     "t": "Fiche UNEP LEAP",
+     "u": "https://leap.unep.org/en/countries/ma/national-legislation/la-loi-cadre-ndeg-99-12-du-6-mars-2014-portant-charte-nationale"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Principes du droit de l'environnement"
+  },
+  {
+   "id": "ma-36-15",
+   "j": "MA",
+   "y": 2016,
+   "s": "force",
+   "r": [
+    "etat"
+   ],
+   "p": [
+    "ind",
+    "pme"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "environnement"
+   ],
+   "n": "Loi sur l'eau",
+   "titre": "Loi n° 36-15 relative à l'eau",
+   "ref": "Dahir n° 1-16-113 du 10 août 2016",
+   "d": "Encadre les prélèvements d'eau et les rejets d'eaux usées, avec autorisations et redevances gérées par les agences de bassin hydraulique.",
+   "qui": "Toute entreprise qui prélève de l'eau (forage, puits, eau de surface) ou rejette des eaux usées.",
+   "obl": [
+    "Autorisation ou déclaration pour les prélèvements ; paiement des redevances.",
+    "Autorisation de déversement et respect des valeurs limites de rejet.",
+    "Contrôles de la police de l'eau ; sanctions en cas d'infraction."
+   ],
+   "dates": [
+    {
+     "d": "2016-08-25",
+     "l": "Publication au Bulletin officiel"
+    }
+   ],
+   "exp": "Le stress hydrique fait de l'eau un sujet prioritaire dans les audits RSE des acheteurs agroalimentaires et textiles.",
+   "src": [
+    {
+     "t": "Texte consolidé (SGG)",
+     "u": "https://www.sgg.gov.ma/Portals/0/textesconsolides/36_15.pdf"
+    },
+    {
+     "t": "Dahir de promulgation (Adala)",
+     "u": "https://adala.justice.gov.ma/api/uploads/2025/11/27/dahir%20n%C2%B0%201-16-113%20portant%20promulgation%20de%20la%20loi%20n%C2%B0%2036-15%20relative%20%C3%A0%20l'eau-1764255109367.pdf"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Prélèvements et rejets d'eau"
+  },
+  {
+   "id": "ma-77-15",
+   "j": "MA",
+   "y": 2016,
+   "s": "force",
+   "r": [
+    "etat"
+   ],
+   "p": [
+    "ind",
+    "pme"
+   ],
+   "sect": [
+    "emballage",
+    "agro"
+   ],
+   "themes": [
+    "produits",
+    "environnement"
+   ],
+   "n": "Interdiction des sacs plastiques",
+   "titre": "Loi n° 77-15 portant interdiction de la fabrication, de l'importation, de l'exportation, de la commercialisation et de l'utilisation de sacs en matières plastiques",
+   "ref": "Loi « zéro mika », en vigueur depuis le 1er juillet 2016",
+   "d": "Interdit les sacs de caisse en plastique ; seuls certains sacs à usage spécifique (industriel, agricole, congélation, déchets) restent autorisés et marqués.",
+   "qui": "Fabricants, importateurs, distributeurs et utilisateurs de sacs en plastique.",
+   "obl": [
+    "Ne pas fabriquer, importer, exporter, vendre ni distribuer les sacs interdits.",
+    "Pour les sacs autorisés : respecter les spécifications et le marquage réglementaires."
+   ],
+   "dates": [
+    {
+     "d": "2016-07-01",
+     "l": "Entrée en vigueur de l'interdiction"
+    }
+   ],
+   "exp": "",
+   "src": [
+    {
+     "t": "Texte officiel (Adala)",
+     "u": "https://adala.justice.gov.ma/api/uploads/2024/03/22/Interdiction%20de%20la%20fabrication,%20de%20l'importation..-1711116868376.pdf"
+    },
+    {
+     "t": "Fiche UNEP LEAP",
+     "u": "https://leap.unep.org/en/countries/ma/national-legislation/loi-ndeg77-15-portant-interdiction-de-la-fabrication-de"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Fabrication et vente de sacs en plastique"
+  },
+  {
+   "id": "ma-ammc-03-19",
+   "j": "MA",
+   "y": 2019,
+   "s": "force",
+   "r": [
+    "ammc"
+   ],
+   "p": [
+    "cot"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "gouvernance"
+   ],
+   "n": "Rapport ESG des sociétés cotées",
+   "titre": "Circulaire de l'AMMC n° 03/19 relative aux opérations et informations financières",
+   "ref": "Circulaire du 20 mars 2019",
+   "d": "Les émetteurs faisant appel public à l'épargne publient un rapport ESG dans leur rapport financier annuel, depuis l'exercice 2019. L'AMMC publie un guide RSE-ESG pour les accompagner.",
+   "qui": "Sociétés cotées à la Bourse de Casablanca et émetteurs de titres (obligations, etc.).",
+   "obl": [
+    "Publier un rapport ESG annuel.",
+    "Présenter les enjeux, politiques et indicateurs environnementaux, sociaux et de gouvernance."
+   ],
+   "dates": [
+    {
+     "d": "2019-03-20",
+     "l": "Date de la circulaire"
+    }
+   ],
+   "exp": "Les grands groupes cotés répercutent ces exigences sur leurs fournisseurs marocains.",
+   "src": [
+    {
+     "t": "Circulaire 03/19 (AMMC)",
+     "u": "https://www.ammc.ma/fr/reglementations/circulaire-de-lautorite-marocaine-du-marche-des-capitaux-ndeg-0319"
+    },
+    {
+     "t": "SNRT News, bilan des reportings ESG (25/09/2024)",
+     "u": "https://snrtnews.com/fr/article/ammc-presentation-du-bilan-des-pratiques-de-reportings-esg-des-emetteurs-103569"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Rapport ESG annuel des émetteurs"
+  },
+  {
+   "id": "ma-49-17",
+   "j": "MA",
+   "y": 2020,
+   "s": "prep",
+   "r": [
+    "etat"
+   ],
+   "p": [
+    "ind"
+   ],
+   "sect": [
+    "metaux",
+    "ciment",
+    "engrais",
+    "agro",
+    "peche",
+    "textile",
+    "auto",
+    "aero",
+    "elec",
+    "emballage",
+    "energie",
+    "bois"
+   ],
+   "themes": [
+    "environnement"
+   ],
+   "n": "Évaluation environnementale",
+   "titre": "Loi n° 49-17 relative à l'évaluation environnementale",
+   "ref": "Remplace la loi n° 12-03 sur les études d'impact",
+   "d": "Promulguée en 2020 (Bulletin officiel 2022), elle remplace la loi 12-03 sur les études d'impact et ajoute l'évaluation stratégique et l'audit des unités industrielles existantes. Elle ne s'applique pleinement qu'après publication de ses décrets, encore en cours de validation fin 2025 : en attendant, la loi 12-03 et ses décrets restent la référence pour les études d'impact.",
+   "qui": "Les porteurs de projets industriels, agricoles ou d'infrastructure listés par les textes d'application, et les unités existantes sans évaluation environnementale.",
+   "obl": [
+    "Étude d'impact sur l'environnement avant autorisation des projets listés ; notice d'impact pour les petits projets.",
+    "Audit environnemental pour les installations existantes jamais évaluées.",
+    "Études réalisées par des bureaux d'études agréés ; contrôles et sanctions renforcés."
+   ],
+   "dates": [],
+   "exp": "Les acheteurs et banques demandent de plus en plus la preuve d'une autorisation environnementale à jour.",
+   "src": [
+    {
+     "t": "Rapport ESY-MAP Maroc, NCEA (11/2025)",
+     "u": "https://pas.eia.nl/files/os/7383-01/7383-01_rapport_esy-map_maroc_11112025.pdf"
+    },
+    {
+     "t": "Texte officiel (Adala)",
+     "u": "https://adala.justice.gov.ma/api/uploads/2024/03/25/L'%C3%A9valuation%20environnementale-1711367038562.pdf"
+    },
+    {
+     "t": "Fiche UNEP LEAP",
+     "u": "https://leap.unep.org/en/countries/ma/national-legislation/loi-ndeg-49-17-relative-levaluation-environnementale"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Études d'impact et audits environnementaux"
+  },
+  {
+   "id": "ma-19-20",
+   "j": "MA",
+   "y": 2021,
+   "s": "force",
+   "r": [
+    "etat",
+    "ammc"
+   ],
+   "p": [
+    "cot"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "gouvernance",
+    "social"
+   ],
+   "n": "Parité dans les conseils",
+   "titre": "Loi n° 19-20 modifiant la loi n° 17-95 sur les sociétés anonymes",
+   "ref": "Publiée au Bulletin officiel le 22 juillet 2021",
+   "d": "Impose des quotas de femmes dans les conseils des sociétés faisant appel public à l'épargne et renforce leurs règles de gouvernance.",
+   "qui": "Sociétés anonymes faisant appel public à l'épargne (dont les sociétés cotées).",
+   "obl": [
+    "Au moins 30 % de chaque sexe au conseil depuis janvier 2024, puis 40 % à l'issue de la première assemblée générale ordinaire suivant le 1er janvier 2027.",
+    "Au moins un membre de chaque sexe dans les comités spécialisés (audit, etc.).",
+    "Rotation des commissaires aux comptes après 12 ans."
+   ],
+   "dates": [
+    {
+     "d": "2024-01-01",
+     "l": "Quota de 30 % dans les conseils"
+    },
+    {
+     "d": "2027-01-01",
+     "l": "Quota porté à 40 %"
+    }
+   ],
+   "exp": "",
+   "src": [
+    {
+     "t": "TelQuel, communiqué AMMC (20/05/2022)",
+     "u": "https://telquel.ma/2022/05/20/rappel-des-nouvelles-regles-de-gouvernance-des-societes-faisant-appel-public-a-lepargne_1767963"
+    },
+    {
+     "t": "Le Matin, 40 % de femmes dans les conseils",
+     "u": "https://lematin.ma/economie/40-de-femmes-dans-les-conseils-veritable-tournant-pour-la-gouvernance/374962"
+    }
+   ],
+   "impact": "direct",
+   "due": 2027,
+   "note": "",
+   "sous": "Quotas de femmes dans les conseils"
+  },
+  {
+   "id": "ma-bam-climat",
+   "j": "MA",
+   "y": 2021,
+   "s": "force",
+   "r": [
+    "bam"
+   ],
+   "p": [
+    "ban"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "climat",
+    "gouvernance"
+   ],
+   "n": "Risques climatiques des banques",
+   "titre": "Directive de Bank Al-Maghrib n° 5/W/2021 relative à la gestion des risques financiers liés au changement climatique et à l'environnement",
+   "ref": "Directive de 2021",
+   "d": "Depuis le 5 mars 2021, les banques intègrent les risques climatiques physiques et de transition dans leur stratégie, leur gouvernance, leur gestion des risques et leur reporting à Bank Al-Maghrib.",
+   "qui": "Les établissements de crédit ; les entreprises emprunteuses en subissent les effets.",
+   "obl": [
+    "Pour les banques : identifier, mesurer et suivre les risques climatiques de leurs clients.",
+    "Pour l'entreprise : s'attendre à des questions sur ses émissions et son exposition climatique lors des demandes de crédit."
+   ],
+   "dates": [],
+   "exp": "Un bilan carbone facilite l'accès aux financements verts des banques marocaines.",
+   "src": [
+    {
+     "t": "Bank Al-Maghrib, réglementation prudentielle",
+     "u": "https://www.bkam.ma/Trouvez-l-information-concernant/Reglementation/Activite-des-etablissements-de-credit-et-assimiles/Reglementation-prudentielle"
+    },
+    {
+     "t": "Hespress, publication de la directive",
+     "u": "https://fr.hespress.com/194991-bam-publie-la-directive-relative-a-la-gestion-des-risques-financiers-lies-au-changement-climatique-et-a-lenvironnement.html"
+    }
+   ],
+   "impact": "indirect",
+   "note": "",
+   "sous": "Risques climatiques dans la gestion des banques"
+  },
+  {
+   "id": "ma-82-21",
+   "j": "MA",
+   "y": 2023,
+   "s": "force",
+   "r": [
+    "etat"
+   ],
+   "p": [
+    "ind",
+    "pme"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "climat"
+   ],
+   "n": "Autoproduction d'électricité",
+   "titre": "Loi n° 82-21 relative à l'autoproduction de l'énergie électrique et décret n° 2-25-100",
+   "ref": "Dahir n° 1-23-21 du 10 février 2023 ; décret publié au BO n° 7489 (2026)",
+   "d": "Permet aux entreprises de produire leur propre électricité renouvelable, raccordée ou non au réseau, et de vendre une partie du surplus. Le décret d'application débloque le dispositif en 2026.",
+   "qui": "Toute entreprise qui veut installer du solaire ou de l'éolien pour sa propre consommation.",
+   "obl": [
+    "Moins de 11 kW : régime simple ; de 11 kW à 5 MW : accord de raccordement ; au-delà de 5 MW : autorisation de l'ONEE.",
+    "Vente du surplus au réseau plafonnée à 20 % de la production annuelle (tarifs fixés par l'ANRE).",
+    "Dossier technique incluant une étude d'impact et une prévision de production sur 3 ans pour les installations moyennes."
+   ],
+   "dates": [
+    {
+     "d": "2026-06-09",
+     "l": "Entrée en vigueur prévue du décret d'application"
+    }
+   ],
+   "exp": "Levier majeur pour réduire les émissions indirectes liées à l'électricité, prises en compte dans le CBAM pour certains produits et dans les bilans demandés par les clients.",
+   "src": [
+    {
+     "t": "Dahir et loi 82-21 (Adala)",
+     "u": "https://adala.justice.gov.ma/api/uploads/2025/06/18/Dahir%20n%C2%BA%201-23-21%20du%2019%20rejeb%201444%20(10%20f%C3%A9vrier%202023)%20portant%20promulgation%20de%20la%20loi%20n%C2%B0%2082-21%20relative%20%C3%A0%20l'autoproduction%20de%20l'%C3%A9nergie%20%C3%A9lectrique-1750255552226.pdf"
+    },
+    {
+     "t": "Médias24, déblocage du dispositif (18/03/2026)",
+     "u": "https://medias24.com/2026/03/18/electricite-apres-trois-ans-dattente-le-maroc-debloque-enfin-lautoproduction-1645705/"
+    }
+   ],
+   "impact": "opportunite",
+   "note": "",
+   "sous": "Produire sa propre électricité renouvelable"
+  },
+  {
+   "id": "ue-batteries",
+   "j": "UE",
+   "y": 2023,
+   "s": "force",
+   "r": [
+    "ue"
+   ],
+   "p": [
+    "exp"
+   ],
+   "sect": [
+    "elec",
+    "auto"
+   ],
+   "themes": [
+    "produits",
+    "social",
+    "climat"
+   ],
+   "n": "Règlement batteries",
+   "titre": "Règlement (UE) 2023/1542 relatif aux batteries et aux déchets de batteries",
+   "ref": "Devoir de vigilance reporté par le règlement (UE) 2025/1561",
+   "d": "Couvre tout le cycle de vie des batteries : empreinte carbone, contenu recyclé, étiquetage, passeport batterie et devoir de vigilance sur les matières premières (cobalt, lithium, nickel, graphite).",
+   "qui": "Fabricants, importateurs et distributeurs de batteries et de produits qui en contiennent, sur le marché de l'UE.",
+   "obl": [
+    "Déclarations d'empreinte carbone et passeport batterie selon les catégories, au fil des actes délégués.",
+    "Politique de devoir de vigilance sur l'approvisionnement en matières premières (reportée à 2027)."
+   ],
+   "dates": [
+    {
+     "d": "2027-08-18",
+     "l": "Début des obligations de devoir de vigilance"
+    }
+   ],
+   "exp": "Concerne la filière batteries et composants qui se développe au Maroc (matériaux de cathode, câblage automobile).",
+   "src": [
+    {
+     "t": "Règlement 2023/1542 (EUR-Lex)",
+     "u": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj"
+    },
+    {
+     "t": "Règlement 2025/1561 (EUR-Lex)",
+     "u": "https://eur-lex.europa.eu/eli/reg/2025/1561/oj"
+    }
+   ],
+   "impact": "direct",
+   "due": 2027,
+   "note": "",
+   "sous": "Empreinte carbone et vigilance des batteries"
+  },
+  {
+   "id": "ue-cbam",
+   "j": "UE",
+   "y": 2023,
+   "s": "force",
+   "r": [
+    "ue"
+   ],
+   "p": [
+    "exp",
+    "ind"
+   ],
+   "sect": [
+    "metaux",
+    "ciment",
+    "engrais",
+    "energie"
+   ],
+   "themes": [
+    "climat"
+   ],
+   "n": "CBAM (MACF)",
+   "titre": "Règlement (UE) 2023/956 établissant un mécanisme d'ajustement carbone aux frontières (CBAM)",
+   "ref": "Modifié par le règlement (UE) 2025/2083 (simplification)",
+   "d": "Les importateurs européens de fer, acier, aluminium, ciment, engrais, hydrogène et électricité paient un prix du carbone sur les émissions intégrées aux produits importés. Ils ont besoin des données d'émissions réelles de leurs fournisseurs, sinon des valeurs par défaut pénalisantes s'appliquent.",
+   "qui": "Importateurs dans l'UE au-delà de 50 tonnes par an de marchandises couvertes ; leurs fournisseurs hors UE, dont les exportateurs marocains, fournissent les données.",
+   "obl": [
+    "Pour l'exportateur : calculer et faire vérifier les émissions directes et indirectes de ses installations, puis les transmettre à ses clients.",
+    "Pour l'importateur : statut de déclarant autorisé, déclaration annuelle et restitution de certificats CBAM.",
+    "Un prix du carbone payé dans le pays d'origine peut être déduit."
+   ],
+   "dates": [
+    {
+     "d": "2026-01-01",
+     "l": "Début de la période définitive"
+    },
+    {
+     "d": "2027-02-01",
+     "l": "Début de la vente des certificats CBAM"
+    },
+    {
+     "d": "2027-09-30",
+     "l": "Première déclaration annuelle (importations 2026)"
+    },
+    {
+     "d": "2034-01-01",
+     "l": "Fin des quotas gratuits dans l'UE : coût CBAM plein"
+    }
+   ],
+   "exp": "Engrais, acier, aluminium et ciment : vos clients vous demandent déjà vos données d'émissions. Sans elles, ils paient plus cher et peuvent changer de fournisseur.",
+   "src": [
+    {
+     "t": "Règlement 2023/956 (EUR-Lex)",
+     "u": "https://eur-lex.europa.eu/eli/reg/2023/956/oj"
+    },
+    {
+     "t": "CBAM Pulse, état des lieux 2026",
+     "u": "https://cbampulse.com/guides/state-of-cbam-2026"
+    }
+   ],
+   "impact": "direct",
+   "due": 2027,
+   "academie": "https://academie-reframe4impact.netlify.app/",
+   "note": "",
+   "sous": "Ajustement carbone aux frontières"
+  },
+  {
+   "id": "ue-csrd",
+   "j": "UE",
+   "y": 2023,
+   "s": "force",
+   "r": [
+    "ue"
+   ],
+   "p": [
+    "exp",
+    "cot"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "gouvernance",
+    "climat",
+    "social"
+   ],
+   "n": "CSRD et VSME",
+   "titre": "Directive (UE) 2022/2464 sur la publication d'informations en matière de durabilité (CSRD), modifiée par la directive Omnibus I (UE) 2026/470",
+   "ref": "Omnibus publié au JOUE le 26 février 2026",
+   "d": "Après l'Omnibus, seules les très grandes entreprises publient un rapport de durabilité. Leurs fournisseurs de moins de 1 000 salariés sont protégés : les données demandées sont plafonnées au standard volontaire VSME.",
+   "qui": "Entreprises de l'UE de plus de 1 000 salariés et 450 M€ de chiffre d'affaires ; groupes non européens réalisant plus de 450 M€ dans l'UE avec une filiale ou succursale de plus de 200 M€.",
+   "obl": [
+    "Pour l'exportateur : répondre aux demandes de données de ses clients soumis à la CSRD (émissions, social, gouvernance).",
+    "Plafond de la chaîne de valeur : un client ne peut pas exiger plus que le standard VSME d'un fournisseur de moins de 1 000 salariés.",
+    "ESRS révisés (environ 60 % de points de données en moins) obligatoires à partir de l'exercice 2027."
+   ],
+   "dates": [
+    {
+     "d": "2026-03-18",
+     "l": "Entrée en vigueur de l'Omnibus I"
+    },
+    {
+     "d": "2027-01-01",
+     "l": "ESRS révisés et plafond VSME (exercice 2027)"
+    },
+    {
+     "d": "2027-03-19",
+     "l": "Date limite de transposition"
+    },
+    {
+     "d": "2028-01-01",
+     "l": "Seuils pour les groupes non européens (exercice 2028)"
+    }
+   ],
+   "exp": "Préparer un reporting VSME vous permet de répondre une fois à tous vos clients européens.",
+   "src": [
+    {
+     "t": "Directive Omnibus I (EUR-Lex)",
+     "u": "https://eur-lex.europa.eu/eli/dir/2026/470/oj"
+    },
+    {
+     "t": "Latham & Watkins, publication au JO",
+     "u": "https://www.lw.com/en/insights/eu-sustainability-omnibus-published-in-the-official-journal"
+    },
+    {
+     "t": "Dechert, CSRD et CSDDD après l'Omnibus (09/2026)",
+     "u": "https://www.dechert.com/content/dechert/en/knowledge/onpoint/2026/9/simplification-in-action---eu-csrd-and-csddd-after-the-omnibus-i.html"
+    }
+   ],
+   "impact": "indirect",
+   "due": 2027,
+   "note": "",
+   "sous": "Données de durabilité demandées par les clients"
+  },
+  {
+   "id": "ue-eudr",
+   "j": "UE",
+   "y": 2023,
+   "s": "avenir",
+   "r": [
+    "ue"
+   ],
+   "p": [
+    "exp"
+   ],
+   "sect": [
+    "agro",
+    "bois",
+    "emballage",
+    "textile",
+    "auto"
+   ],
+   "themes": [
+    "environnement",
+    "produits",
+    "social"
+   ],
+   "n": "Règlement déforestation (EUDR)",
+   "titre": "Règlement (UE) 2023/1115 relatif aux produits sans déforestation (EUDR)",
+   "ref": "Modifié par les règlements (UE) 2024/3234 et 2025/2650",
+   "d": "Interdit de vendre dans l'UE des produits liés à la déforestation. Bovins (dont le cuir), cacao, café, palmier à huile, caoutchouc, soja et bois (y compris papier, carton et meubles) doivent être tracés jusqu'à la parcelle.",
+   "qui": "Les opérateurs qui mettent ces produits sur le marché de l'UE ; leurs fournisseurs marocains doivent fournir les données de traçabilité.",
+   "obl": [
+    "Données de géolocalisation des parcelles de production et preuve de légalité.",
+    "Déclaration de diligence raisonnée par l'opérateur européen avant mise sur le marché.",
+    "Plus de déclaration pour les opérateurs en aval et les commerçants depuis la révision de 2025."
+   ],
+   "dates": [
+    {
+     "d": "2026-12-30",
+     "l": "Application aux grandes et moyennes entreprises"
+    },
+    {
+     "d": "2027-06-30",
+     "l": "Application aux micro et petites entreprises"
+    },
+    {
+     "d": "2027-12-30",
+     "l": "Nouveaux produits ajoutés à l'annexe I (règlement délégué 2026/2102)"
+    }
+   ],
+   "exp": "Concerne les exportateurs de cuir, de meubles en bois, d'emballages en carton, de produits contenant du cacao, du café ou de l'huile de palme, et de pièces en caoutchouc.",
+   "src": [
+    {
+     "t": "Règlement 2023/1115 (EUR-Lex)",
+     "u": "https://eur-lex.europa.eu/eli/reg/2023/1115/oj"
+    },
+    {
+     "t": "Commission européenne, Access2Markets",
+     "u": "https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation"
+    },
+    {
+     "t": "Konstata, calendrier à jour (13/11/2026)",
+     "u": "https://konstata.com/eudr/is-the-eudr-delayed"
+    }
+   ],
+   "impact": "direct",
+   "due": 2026,
+   "note": "",
+   "sous": "Produits liés à la déforestation"
+  },
+  {
+   "id": "acaps-climat",
+   "j": "MA",
+   "y": 2024,
+   "s": "force",
+   "r": [
+    "acaps"
+   ],
+   "p": [
+    "ban"
+   ],
+   "sect": [
+    "services"
+   ],
+   "themes": [
+    "climat",
+    "gouvernance"
+   ],
+   "impact": "indirect",
+   "n": "ACAPS : climat chez les assureurs",
+   "titre": "Intégration des risques climatiques par les entreprises d'assurance (ACAPS)",
+   "ref": "Texte de référence à confirmer auprès de l'ACAPS",
+   "d": "Depuis 2024, les assureurs doivent intégrer formellement les périls climatiques dans leur gouvernance, selon la presse ; le texte de référence reste à confirmer auprès de l'ACAPS.",
+   "qui": "Entreprises d'assurance et de réassurance.",
+   "note": "Texte de référence non identifié : à confirmer.",
+   "src": [
+    {
+     "t": "Hespress",
+     "u": "https://fr.hespress.com/470829-470829.html"
+    }
+   ],
+   "dates": [],
+   "exp": "",
+   "obl": [],
+   "sous": "Périls climatiques dans la gouvernance des assureurs"
+  },
+  {
+   "id": "ue-csddd",
+   "j": "UE",
+   "y": 2024,
+   "s": "avenir",
+   "r": [
+    "ue"
+   ],
+   "p": [
+    "exp"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "social",
+    "environnement",
+    "gouvernance"
+   ],
+   "n": "Devoir de vigilance européen (CSDDD)",
+   "titre": "Directive (UE) 2024/1760 sur le devoir de vigilance des entreprises en matière de durabilité (CSDDD), modifiée par la directive (UE) 2026/470",
+   "ref": "Seuils relevés par l'Omnibus I",
+   "d": "Oblige les très grandes entreprises à identifier et traiter les atteintes aux droits humains et à l'environnement dans leurs activités et leur chaîne de valeur.",
+   "qui": "Entreprises de l'UE de plus de 5 000 salariés et 1,5 Md€ de chiffre d'affaires ; entreprises non européennes réalisant plus de 1,5 Md€ dans l'UE.",
+   "obl": [
+    "Pour l'exportateur : questionnaires, clauses contractuelles, audits et plans d'action demandés par les donneurs d'ordre.",
+    "Pour l'entreprise assujettie : cartographie des risques, prévention, mécanisme de plainte, suivi."
+   ],
+   "dates": [
+    {
+     "d": "2028-07-26",
+     "l": "Date limite de transposition"
+    },
+    {
+     "d": "2029-07-26",
+     "l": "Application aux entreprises concernées"
+    }
+   ],
+   "exp": "Les grands distributeurs et industriels européens anticipent : attendez-vous à des audits sociaux et environnementaux plus fréquents.",
+   "src": [
+    {
+     "t": "Directive Omnibus I (EUR-Lex)",
+     "u": "https://eur-lex.europa.eu/eli/dir/2026/470/oj"
+    },
+    {
+     "t": "Latham & Watkins, publication au JO",
+     "u": "https://www.lw.com/en/insights/eu-sustainability-omnibus-published-in-the-official-journal"
+    }
+   ],
+   "impact": "indirect",
+   "due": 2029,
+   "note": "",
+   "sous": "Vigilance sur la chaîne de valeur"
+  },
+  {
+   "id": "ue-empco",
+   "j": "UE",
+   "y": 2024,
+   "s": "force",
+   "r": [
+    "ue"
+   ],
+   "p": [
+    "exp"
+   ],
+   "sect": [
+    "agro",
+    "textile",
+    "emballage",
+    "elec",
+    "bois"
+   ],
+   "themes": [
+    "produits"
+   ],
+   "n": "Allégations environnementales (EmpCo)",
+   "titre": "Directive (UE) 2024/825 donnant aux consommateurs les moyens d'agir en faveur de la transition verte",
+   "ref": "Applicable depuis le 27 septembre 2026",
+   "d": "Interdit les allégations environnementales génériques non prouvées (« écologique », « vert »), les labels de durabilité non certifiés et les produits dits « neutres en carbone » grâce à la compensation.",
+   "qui": "Toute entreprise qui vend aux consommateurs européens ou fournit des produits vendus sous des allégations environnementales.",
+   "obl": [
+    "Ne plus utiliser d'allégation générique sans performance environnementale reconnue.",
+    "Labels de durabilité uniquement s'ils reposent sur un système de certification ou une autorité publique.",
+    "Pas d'allégation de neutralité carbone d'un produit fondée sur la compensation."
+   ],
+   "dates": [
+    {
+     "d": "2026-09-27",
+     "l": "Application dans les États membres"
+    }
+   ],
+   "exp": "Revoyez vos étiquettes, fiches produits et supports marketing destinés au marché européen.",
+   "src": [
+    {
+     "t": "Directive 2024/825 (EUR-Lex)",
+     "u": "https://eur-lex.europa.eu/eli/dir/2024/825/oj"
+    },
+    {
+     "t": "Mayer Brown, état des lieux (10/2026)",
+     "u": "https://www.mayerbrown.com/en/insights/publications/2026/10/the-eu-directive-on-empowering-consumers-for-the-green-transition-two-years-on-what-it-requires-and-where-the-member-states-stand"
+    }
+   ],
+   "impact": "indirect",
+   "note": "",
+   "sous": "Allégations environnementales et labels"
+  },
+  {
+   "id": "ue-espr",
+   "j": "UE",
+   "y": 2024,
+   "s": "force",
+   "r": [
+    "ue"
+   ],
+   "p": [
+    "exp"
+   ],
+   "sect": [
+    "textile",
+    "metaux",
+    "bois",
+    "elec"
+   ],
+   "themes": [
+    "produits"
+   ],
+   "n": "Écoconception (ESPR)",
+   "titre": "Règlement (UE) 2024/1781 sur l'écoconception des produits durables (ESPR)",
+   "ref": "Mesures sur les invendus adoptées le 9 février 2026",
+   "d": "Cadre pour fixer, produit par produit, des exigences de durabilité, de réparabilité et d'information (passeport numérique). Interdit déjà la destruction des vêtements et chaussures invendus par les grandes entreprises.",
+   "qui": "Entreprises qui mettent sur le marché de l'UE les produits visés par les actes délégués successifs.",
+   "obl": [
+    "Interdiction de détruire les textiles et chaussures invendus (grandes entreprises dès juillet 2026, moyennes en 2030).",
+    "Exigences produit (durabilité, contenu recyclé, passeport numérique) au fil des actes délégués."
+   ],
+   "dates": [
+    {
+     "d": "2026-07-19",
+     "l": "Interdiction de destruction des invendus (grandes entreprises)"
+    },
+    {
+     "d": "2030-07-19",
+     "l": "Extension aux moyennes entreprises"
+    }
+   ],
+   "exp": "Les marques européennes demanderont à leurs ateliers marocains des données de composition et de traçabilité pour le passeport numérique.",
+   "src": [
+    {
+     "t": "Règlement 2024/1781 (EUR-Lex)",
+     "u": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj"
+    },
+    {
+     "t": "Baker McKenzie, mesures ESPR (11/02/2026)",
+     "u": "https://www.bakermckenzie.com/en/insights/european-union-european-commission-adopts-new-espr-measures"
+    }
+   ],
+   "impact": "indirect",
+   "note": "",
+   "sous": "Écoconception et passeport numérique"
+  },
+  {
+   "id": "ue-travail-force",
+   "j": "UE",
+   "y": 2024,
+   "s": "avenir",
+   "r": [
+    "ue"
+   ],
+   "p": [
+    "exp"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "social"
+   ],
+   "n": "Interdiction du travail forcé",
+   "titre": "Règlement (UE) 2024/3015 interdisant les produits issus du travail forcé sur le marché de l'Union",
+   "ref": "Lignes directrices publiées au JOUE le 3 septembre 2026",
+   "d": "Interdit la mise sur le marché de l'UE et l'exportation de tout produit fabriqué, en tout ou en partie, avec du travail forcé, quelle que soit la taille de l'entreprise.",
+   "qui": "Tous les produits et toutes les entreprises, y compris les fournisseurs indirects hors UE. Pas d'exemption pour les PME.",
+   "obl": [
+    "Pouvoir démontrer l'absence de travail forcé dans sa chaîne d'approvisionnement en cas d'enquête.",
+    "Produits interdits retirés du marché et éliminés aux frais de l'opérateur."
+   ],
+   "dates": [
+    {
+     "d": "2027-12-14",
+     "l": "Application de l'interdiction"
+    }
+   ],
+   "exp": "Attendez-vous à des demandes de preuves sur les conditions de travail, y compris chez vos propres fournisseurs.",
+   "src": [
+    {
+     "t": "Commission européenne, page du règlement",
+     "u": "https://single-market-economy.ec.europa.eu/single-market/goods/forced-labour-regulation_en"
+    },
+    {
+     "t": "Morgan Lewis (11/2026)",
+     "u": "https://www.morganlewis.com/pubs/2026/11/new-european-regulation-on-forced-labour-what-companies-need-to-know"
+    }
+   ],
+   "impact": "direct",
+   "due": 2027,
+   "note": "",
+   "sous": "Produits issus du travail forcé"
+  },
+  {
+   "id": "bam-1w2025",
+   "j": "MA",
+   "y": 2025,
+   "s": "force",
+   "r": [
+    "bam"
+   ],
+   "p": [
+    "ban"
+   ],
+   "sect": [
+    "services"
+   ],
+   "themes": [
+    "climat",
+    "gouvernance"
+   ],
+   "impact": "indirect",
+   "n": "BAM 1/W/2025 : publication climat",
+   "titre": "Directive de Bank Al-Maghrib n° 1/W/2025 sur la publication d'informations relatives aux risques climatiques",
+   "ref": "Applicable depuis le 24 janvier 2025",
+   "d": "Depuis le 24 janvier 2025, les banques publient leur approche des risques climatiques : gouvernance, effets sur le modèle d'affaires, gestion des risques et indicateurs, dont leurs émissions de gaz à effet de serre.",
+   "qui": "Établissements de crédit.",
+   "dates": [
+    {
+     "d": "2025-01-24",
+     "l": "Entrée en application"
+    }
+   ],
+   "src": [
+    {
+     "t": "L'Essentiel Droits africains des affaires",
+     "u": "https://www.labase-lextenso.fr/lessentiel-droits-africains-des-affaires/DAA202z9"
+    }
+   ],
+   "exp": "",
+   "obl": [],
+   "note": "",
+   "sous": "Publication des risques climatiques des banques"
+  },
+  {
+   "id": "bam-2w2025",
+   "j": "MA",
+   "y": 2025,
+   "s": "force",
+   "r": [
+    "bam"
+   ],
+   "p": [
+    "ban",
+    "ind",
+    "cot"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "climat"
+   ],
+   "impact": "indirect",
+   "due": 2027,
+   "n": "BAM 2/W/2025 : données des grands emprunteurs",
+   "titre": "Directive de Bank Al-Maghrib n° 2/W/2025 sur la collecte de données climatiques auprès des grands emprunteurs",
+   "ref": "Délai de 24 mois (48 mois pour les filiales)",
+   "d": "Les banques collectent auprès de leurs grands emprunteurs des données sur leur exposition aux risques climatiques et les transmettent à Bank Al-Maghrib. Délai de 24 mois (48 pour les filiales) : vers janvier 2027 pour les banques et 2029 pour les filiales (calculé). Les grandes entreprises clientes recevront ces demandes de données.",
+   "qui": "Banques, et leurs grands emprunteurs (entreprises) qui doivent fournir les données.",
+   "obl": [
+    "Pour l'entreprise emprunteuse : fournir à sa banque des données sur son exposition aux risques climatiques et ses émissions."
+   ],
+   "dates": [
+    {
+     "d": "2027-01-01",
+     "l": "Échéance pour les banques (calculée)"
+    },
+    {
+     "d": "2029-01-01",
+     "l": "Échéance pour les filiales (calculée)"
+    }
+   ],
+   "exp": "Un bilan carbone à jour vous permet de répondre à votre banque comme à vos clients européens.",
+   "src": [
+    {
+     "t": "Le360",
+     "u": "https://fr.le360.ma/economie/taxe-carbone-europeenne-le-secteur-bancaire-marocain-egalement-concerne_JBGTN3Z4YZA6RCRZ64GEOHI22Q/"
+    }
+   ],
+   "note": "",
+   "sous": "Données climat demandées aux grands emprunteurs"
+  },
+  {
+   "id": "label-pme",
+   "j": "MA",
+   "y": 2025,
+   "s": "vol",
+   "r": [
+    "cgem"
+   ],
+   "p": [
+    "pme"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "gouvernance",
+    "social",
+    "environnement"
+   ],
+   "impact": "opportunite",
+   "n": "Label PME Responsable",
+   "titre": "Label PME Responsable (CGEM et Maroc PME)",
+   "ref": "Lancé en mai 2025",
+   "d": "Lancé en mai 2025 avec Maroc PME : référentiel progressif en cinq piliers (emploi, éthique, relation clients, relations fournisseurs, environnement). Cinq cabinets accrédités pour évaluer les candidates.",
+   "qui": "PME marocaines volontaires.",
+   "obl": [
+    "Démarche volontaire, évaluation par un cabinet accrédité."
+   ],
+   "src": [
+    {
+     "t": "TelQuel (11/11/2025)",
+     "u": "https://telquel.ma/instant-t/2025/11/11/label-pme-responsable-la-cgem-accredite-cinq-cabinets-pour-levaluation-des-entreprises-candidates_1960349/"
+    }
+   ],
+   "dates": [],
+   "exp": "",
+   "note": "",
+   "sous": "Démarche RSE des PME, volontaire"
+  },
+  {
+   "id": "ue-cbam-aval",
+   "j": "UE",
+   "y": 2025,
+   "s": "prep",
+   "r": [
+    "ue"
+   ],
+   "p": [
+    "exp",
+    "ind"
+   ],
+   "sect": [
+    "metaux",
+    "auto",
+    "elec",
+    "aero"
+   ],
+   "themes": [
+    "climat"
+   ],
+   "n": "Extension du CBAM aux produits aval",
+   "titre": "Proposition de règlement COM(2025) 989 étendant le CBAM aux produits en aval et renforçant la lutte contre le contournement",
+   "ref": "Procédure 2025/0419(COD), non adoptée",
+   "d": "Étendrait le CBAM à des produits transformés contenant beaucoup d'acier ou d'aluminium (pièces, composants, équipements) et ajouterait des règles anti-contournement.",
+   "qui": "Fabricants de produits métalliques transformés exportés vers l'UE, y compris équipementiers.",
+   "obl": [
+    "Si adoptée : mêmes obligations de données d'émissions que pour l'acier et l'aluminium bruts.",
+    "Liste exacte des produits à confirmer dans le texte final."
+   ],
+   "dates": [
+    {
+     "d": "2026-06-12",
+     "l": "Orientation générale du Conseil"
+    },
+    {
+     "d": "2026-07-06",
+     "l": "Vote de la commission ENVI du Parlement"
+    }
+   ],
+   "exp": "Les équipementiers automobiles et fabricants de pièces métalliques marocains pourraient entrer dans le champ.",
+   "src": [
+    {
+     "t": "CBAM Pulse, état des lieux 2026",
+     "u": "https://cbampulse.com/guides/state-of-cbam-2026"
+    },
+    {
+     "t": "Publicea, extension aval",
+     "u": "https://publicea.be/insights/cbam-definitive-phase-downstream-extension"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Pièces et produits en acier ou aluminium"
+  },
+  {
+   "id": "ue-ppwr",
+   "j": "UE",
+   "y": 2025,
+   "s": "force",
+   "r": [
+    "ue"
+   ],
+   "p": [
+    "exp"
+   ],
+   "sect": [
+    "emballage",
+    "agro",
+    "peche",
+    "textile",
+    "elec",
+    "auto"
+   ],
+   "themes": [
+    "produits",
+    "environnement"
+   ],
+   "n": "Emballages (PPWR)",
+   "titre": "Règlement (UE) 2025/40 relatif aux emballages et aux déchets d'emballages (PPWR)",
+   "ref": "Applicable depuis le 12 août 2026",
+   "d": "Fixe des exigences de durabilité pour tous les emballages vendus dans l'UE : substances, recyclabilité, contenu recyclé, étiquetage, réduction et réemploi, plus la responsabilité élargie du producteur.",
+   "qui": "Fabricants, importateurs et distributeurs d'emballages ou de produits emballés mis sur le marché de l'UE, quel que soit le matériau.",
+   "obl": [
+    "Documentation technique et déclaration de conformité des emballages.",
+    "Restrictions des PFAS dans les emballages alimentaires.",
+    "Étiquetage harmonisé, recyclabilité et contenu recyclé minimal selon un calendrier progressif jusqu'en 2030 et au-delà."
+   ],
+   "dates": [
+    {
+     "d": "2026-08-12",
+     "l": "Entrée en application"
+    }
+   ],
+   "exp": "Vos clients européens vont exiger des emballages conformes et documentés : anticipez avec vos fournisseurs d'emballages.",
+   "src": [
+    {
+     "t": "Règlement 2025/40 (EUR-Lex)",
+     "u": "https://eur-lex.europa.eu/eli/reg/2025/40/oj"
+    },
+    {
+     "t": "Commission européenne, entrée en application",
+     "u": "https://environment.ec.europa.eu/news/new-eu-rules-packaging-enter-application-2026-08-11_en"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Exigences sur les emballages"
+  },
+  {
+   "id": "ue-rep-textile",
+   "j": "UE",
+   "y": 2025,
+   "s": "avenir",
+   "r": [
+    "ue"
+   ],
+   "p": [
+    "exp"
+   ],
+   "sect": [
+    "textile"
+   ],
+   "themes": [
+    "produits",
+    "environnement"
+   ],
+   "n": "REP textile",
+   "titre": "Directive (UE) 2025/1892 modifiant la directive-cadre sur les déchets (textiles et gaspillage alimentaire)",
+   "ref": "Entrée en vigueur en octobre 2025",
+   "d": "Crée une responsabilité élargie du producteur pour les textiles, vêtements et chaussures dans tous les États membres : les metteurs sur le marché financent la collecte et le recyclage.",
+   "qui": "Producteurs et metteurs sur le marché de textiles et chaussures dans l'UE, y compris les vendeurs à distance hors UE (représentant autorisé).",
+   "obl": [
+    "Contribution financière aux filières REP, modulée selon l'écoconception.",
+    "Vente à distance depuis l'étranger : désigner un représentant autorisé dans chaque État membre."
+   ],
+   "dates": [
+    {
+     "d": "2027-06-17",
+     "l": "Date limite de transposition"
+    },
+    {
+     "d": "2028-04-17",
+     "l": "Filières REP textiles en place"
+    }
+   ],
+   "exp": "Les donneurs d'ordre textiles demanderont des données d'écoconception (durabilité, recyclabilité) pour réduire leurs contributions.",
+   "src": [
+    {
+     "t": "Directive 2025/1892 (EUR-Lex)",
+     "u": "https://eur-lex.europa.eu/eli/dir/2025/1892/oj"
+    },
+    {
+     "t": "Debevoise, analyse (16/10/2025)",
+     "u": "https://www.debevoise.com/insights/publications/2025/10/the-european-unions-revised-directive-on"
+    }
+   ],
+   "impact": "indirect",
+   "due": 2028,
+   "note": "",
+   "sous": "Responsabilité élargie du producteur textile"
+  },
+  {
+   "id": "ma-62-25",
+   "j": "MA",
+   "y": 2026,
+   "s": "prep",
+   "r": [
+    "etat"
+   ],
+   "p": [
+    "ind",
+    "exp"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "climat",
+    "gouvernance"
+   ],
+   "n": "Loi climat et marché carbone",
+   "titre": "Avant-projet de loi n° 62-25 relative aux changements climatiques et à la régulation du marché du carbone",
+   "ref": "Mis en consultation publique par le SGG le 14 septembre 2026",
+   "d": "Premier cadre légal climat du Maroc : registre national, plateforme de transparence climatique et commission dédiée, avec un marché du carbone orienté vers l'export. Les obligations précises pour les entreprises restent à fixer.",
+   "qui": "À préciser par le texte final et ses décrets ; les industriels émetteurs sont les premiers visés.",
+   "obl": [
+    "Création d'un registre national et d'une plateforme de transparence climatique.",
+    "Encadrement d'un marché du carbone (crédits), sans obligation de réduction imposée aux industriels dans l'avant-projet selon la presse.",
+    "Contraintes contraignantes renvoyées à des textes ultérieurs."
+   ],
+   "dates": [
+    {
+     "d": "2026-09-14",
+     "l": "Mise en consultation publique"
+    }
+   ],
+   "exp": "Un prix du carbone payé au Maroc pourrait à terme être déduit du coût CBAM des importateurs européens : à suivre de près.",
+   "src": [
+    {
+     "t": "TelQuel, enjeux de l'avant-projet (22/09/2026)",
+     "u": "https://telquel.ma/2026/09/22/marche-carbone-comprendre-les-enjeux-de-lavant-projet-de-loi-62-25_2008801"
+    },
+    {
+     "t": "Le Desk, échanges Maroc-UE sur la taxe carbone (10/11/2026)",
+     "u": "https://ledesk.ma/2026/11/10/bruxelles-confirme-des-echanges-avec-le-maroc-sur-sa-taxe-carbone-aux-frontieres/"
+    },
+    {
+     "t": "LesEco, marché du carbone",
+     "u": "https://leseco.ma/business/marche-du-carbone-le-maroc-fixe-les-regles-du-jeu.html"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Registre carbone et marché du carbone"
+  },
+  {
+   "id": "ma-pact-decarbonation",
+   "j": "MA",
+   "y": 2026,
+   "s": "vol",
+   "r": [
+    "etat"
+   ],
+   "p": [
+    "pme",
+    "ind"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "climat",
+    "environnement"
+   ],
+   "n": "PACT'Décarbonation/Eau (Maroc PME)",
+   "titre": "Programme PACT'Décarbonation/Eau du Pacte TPME, opéré par Maroc PME",
+   "ref": "Lancé le 29 avril 2026",
+   "d": "Prend en charge 80 % du coût des actions de conseil et d'expertise technique en décarbonation et en gestion de l'eau, avec un plafond de 1 MDH par entreprise.",
+   "qui": "Entreprises de droit privé marocain avec un chiffre d'affaires HT inférieur ou égal à 200 MDH.",
+   "obl": [
+    "Pas une obligation : un financement à solliciter auprès de Maroc PME.",
+    "Missions réalisées par un prestataire référencé par Maroc PME."
+   ],
+   "dates": [
+    {
+     "d": "2026-04-29",
+     "l": "Lancement du programme"
+    }
+   ],
+   "exp": "Permet de financer un bilan carbone, des données CBAM ou un plan de décarbonation demandés par vos clients.",
+   "src": [
+    {
+     "t": "Page officielle Maroc PME",
+     "u": "https://marocpme.gov.ma/pactdecarbonation-eau/"
+    }
+   ],
+   "impact": "opportunite",
+   "note": "",
+   "sous": "Financement du conseil en décarbonation"
+  },
+  {
+   "id": "ma-taxe-carbone",
+   "j": "MA",
+   "y": 2026,
+   "s": "prep",
+   "r": [
+    "etat"
+   ],
+   "p": [
+    "ind",
+    "exp"
+   ],
+   "sect": [
+    "metaux",
+    "ciment",
+    "engrais",
+    "energie"
+   ],
+   "themes": [
+    "climat"
+   ],
+   "n": "Taxe carbone nationale",
+   "titre": "Taxe carbone nationale (en préparation)",
+   "ref": "Annoncée dans les travaux de la loi de finances 2025 ; aucun projet de loi déposé à ce jour",
+   "d": "Annoncée par la loi de finances 2025 pour 2026, elle viserait d'abord les secteurs du mécanisme carbone européen : ciment, acier, aluminium, engrais, hydrogène, électricité. En décembre 2026, elle n'est pas encore perçue et aucun projet de loi n'a été déposé.",
+   "qui": "Non défini à ce stade ; les secteurs couverts par le CBAM européen sont les plus exposés.",
+   "obl": [
+    "Aucune obligation en vigueur à ce jour.",
+    "Base légale, taux et secteurs à fixer par une loi de finances et ses textes d'application."
+   ],
+   "dates": [],
+   "exp": "Si le Maroc applique un prix du carbone, les importateurs européens pourront le déduire de leur facture CBAM : l'argent resterait au Maroc.",
+   "src": [
+    {
+     "t": "Le Desk (10/11/2026)",
+     "u": "https://ledesk.ma/2026/11/10/bruxelles-confirme-des-echanges-avec-le-maroc-sur-sa-taxe-carbone-aux-frontieres/"
+    },
+    {
+     "t": "Médias24 (27/01/2025)",
+     "u": "https://medias24.com/2025/01/27/taxe-carbone-une-entree-en-vigueur-imminente-en-janvier-2026/"
+    },
+    {
+     "t": "LesEco, en attendant la taxe carbone",
+     "u": "https://leseco.ma/business/fiscalite-en-attendant-la-taxe-carbone.html"
+    }
+   ],
+   "impact": "direct",
+   "note": "",
+   "sous": "Prix du carbone national, en préparation"
+  },
+  {
+   "id": "taxonomie",
+   "j": "MA",
+   "y": 2026,
+   "s": "prep",
+   "r": [
+    "etat",
+    "bam",
+    "ammc",
+    "acaps"
+   ],
+   "p": [
+    "ban",
+    "cot",
+    "ind"
+   ],
+   "sect": [
+    "tous"
+   ],
+   "themes": [
+    "climat",
+    "gouvernance"
+   ],
+   "impact": "opportunite",
+   "n": "Taxonomie financière verte",
+   "titre": "Taxonomie financière verte du Maroc",
+   "ref": "Consultation publique close le 31 juillet 2026",
+   "d": "Référentiel des activités « vertes » (atténuation et adaptation), porté par le ministère des Finances, Bank Al-Maghrib, l'AMMC, l'ACAPS et le ministère de la Transition énergétique. Consultation publique close le 31 juillet 2026, texte en finalisation.",
+   "qui": "Banques, assureurs, émetteurs et entreprises qui cherchent un financement vert.",
+   "dates": [
+    {
+     "d": "2026-07-31",
+     "l": "Clôture de la consultation publique"
+    }
+   ],
+   "exp": "Classer vos investissements de décarbonation comme « verts » facilitera leur financement.",
+   "src": [
+    {
+     "t": "AMMC, consultation publique",
+     "u": "https://www.ammc.ma/fr/actualites/lancement-de-la-consultation-publique-elargie-sur-le-projet-de-taxonomie-financiere"
+    }
+   ],
+   "obl": [],
+   "note": "",
+   "sous": "Classement des activités vertes"
+  },
+  {
+   "id": "uk-cbam",
+   "j": "UK",
+   "y": 2026,
+   "s": "avenir",
+   "r": [
+    "uk"
+   ],
+   "p": [
+    "exp",
+    "ind"
+   ],
+   "sect": [
+    "metaux",
+    "ciment",
+    "engrais",
+    "energie"
+   ],
+   "themes": [
+    "climat"
+   ],
+   "n": "CBAM britannique",
+   "titre": "Carbon Border Adjustment Mechanism du Royaume-Uni",
+   "ref": "Pouvoirs prévus par le Finance Act 2026 ; textes d'application déposés en juillet et septembre 2026",
+   "d": "Taxe carbone britannique sur les importations d'aluminium, de ciment, d'engrais, d'hydrogène, de fer et d'acier, à partir de 2027.",
+   "qui": "Importateurs britanniques au-delà de 50 000 £ de marchandises couvertes sur 12 mois ; leurs fournisseurs fournissent les données d'émissions.",
+   "obl": [
+    "Pour l'exportateur : fournir des données d'émissions vérifiées à ses clients britanniques.",
+    "Pour l'importateur : enregistrement, déclaration et paiement ; déduction possible d'un prix du carbone payé à l'étranger."
+   ],
+   "dates": [
+    {
+     "d": "2027-01-01",
+     "l": "Démarrage du CBAM britannique"
+    },
+    {
+     "d": "2028-05-31",
+     "l": "Première déclaration et paiement (année 2027)"
+    }
+   ],
+   "exp": "Les données préparées pour le CBAM européen pourront servir aussi pour vos clients britanniques.",
+   "src": [
+    {
+     "t": "Gouvernement britannique, synthèse de la politique",
+     "u": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary"
+    },
+    {
+     "t": "Clifford Chance, guide 2026",
+     "u": "https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2026/09/2026-UK-CBAM-primer.pdf"
+    }
+   ],
+   "impact": "direct",
+   "due": 2027,
+   "note": "",
+   "sous": "Ajustement carbone aux frontières"
+  }
+ ]
+}
