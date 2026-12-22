@@ -158,3 +158,116 @@ button.rg-box:hover{box-shadow:inset 0 0 0 1.5px var(--green)}
   .rg-place{padding:22px 20px}
   .wm-l1{font-size:13px}
 }
+
+/* ===== Page Maroc v3 (22/12) : onglets, profils, lignes, marchés, fiche sur place ===== */
+.rg-head h1{font-size:clamp(26px,2.8vw,34px)}
+.rg-tabs{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:22px;border-bottom:1px solid #1B2A5E}
+.rg-tabs [role=tablist]{display:flex;gap:0}
+.rg-tabs [role=tab]{all:unset;cursor:pointer;font:600 16px/1 var(--font);padding:14px 18px 13px;color:#3A4A82;border:1px solid transparent;border-bottom:0;margin-bottom:-1px}
+.rg-tabs [role=tab]:hover{color:#1B2A5E;background:rgba(27,42,94,.05)}
+.rg-tabs [role=tab][aria-selected=true]{color:#1B2A5E;background:#F1EBDF;border-color:#1B2A5E;box-shadow:inset 0 3px 0 #D9622B}
+.rg-tabs [role=tab]:focus-visible,.rg-reset:focus-visible,.rg-help-t:focus-visible,.rg-pc:focus-visible,.rg-itb:focus-visible{outline:2px solid #D9622B;outline-offset:2px}
+.rg-reset{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font:500 15px/1 var(--font);color:#1B2A5E;padding:10px 4px 12px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.rg-reset:hover{color:#D9622B}
+.rg-panel{padding-block:26px 48px}
+.rg-panel[hidden]{display:none}
+
+/* profils */
+.rg-flow{position:relative}
+.rg-pcards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;position:relative;z-index:1}
+.rg-pc{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:150px;padding:20px 12px;background:#DCE3F2;color:#1B2A5E;border:1px solid #B9C3DD;text-align:center;transition:transform .18s,border-color .18s,background .18s,box-shadow .18s}
+.rg-pc b{font:600 16.5px/1.2 var(--font)}
+.rg-pc:hover,.rg-pc:focus-visible{border-color:#1B2A5E;transform:translateY(-3px);box-shadow:0 6px 0 -2px rgba(27,42,94,.12)}
+.rg-pc[aria-pressed=true]{background:#1B2A5E;color:#F1EBDF;border-color:#1B2A5E}
+.rg-pc[aria-pressed=true]::after{content:"";position:absolute;top:10px;right:10px;width:20px;height:20px;background:#D9622B url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 6.5' fill='none' stroke='%231B1B1B' stroke-width='2'/%3E%3C/svg%3E") center/20px no-repeat}
+.rg-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:0}
+.rg-lines path{fill:none;stroke:#D9622B;stroke-width:2}
+.rg-lines rect{fill:#D9622B}
+
+/* organismes et marchés */
+.rg-markets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:84px;align-items:start;position:relative;z-index:1}
+.rg-markets[hidden]{display:none}
+.rg-mk{background:#F7F2E8;border:1px solid #1B2A5E;animation:rgin .3s both}
+.rg-mk header{display:flex;align-items:center;gap:10px;padding:14px 16px;background:#1B2A5E;color:#F1EBDF}
+.rg-mk h2{font:600 16.5px/1.2 var(--font);color:#F1EBDF;margin:0;letter-spacing:-.01em}
+.rg-mk .n{margin-left:auto;font-size:13.5px;color:#C3C9DE;white-space:nowrap}
+.flag{width:24px;height:16px;flex:none;display:block}
+.rg-it{border-top:1px solid #D6CCB8}
+.rg-it:first-of-type{border-top:0}
+.rg-itb{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:12px;width:100%;padding:13px 16px}
+.rg-itb:hover{background:#EFE7D7}
+.rg-itb span{display:grid;gap:3px;flex:1}
+.rg-itb b{font:600 15.5px/1.25 var(--font);color:#1B2A5E}
+.rg-itb small{font-size:13.5px;line-height:1.35;color:#3A4A82}
+.chev{width:9px;height:9px;flex:none;border-right:1.8px solid #D9622B;border-bottom:1.8px solid #D9622B;transform:rotate(-45deg);transition:transform .2s;margin-right:4px}
+.rg-it.open .chev{transform:rotate(45deg)}
+.rg-it.open .rg-itb{background:#EFE7D7}
+.rg-fiche{padding:4px 16px 18px;display:grid;gap:8px;font-size:15px;animation:rgin .25s both}
+.rg-fiche h3{font:600 14.5px/1.2 var(--font);margin:8px 0 0;color:#1B2A5E}
+.rg-fiche ul{margin:0;padding-left:18px}
+.rg-fiche li{margin:3px 0}
+.rg-fiche a{color:#1B2A5E;text-underline-offset:3px}
+.rg-fiche a.btn{color:var(--btn-ink);text-decoration:none;margin-top:6px}
+.rg-card a.btn{text-decoration:none;justify-self:start}
+.rg-fiche .st,.rg-card .st{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:#1B2A5E;font-weight:500}
+.rg-fiche .exp,.rg-card .exp{background:#E8DFCC;padding:10px 12px;font-size:14.5px;border-radius:0}
+.rg-fiche .note{color:#B84A1C;font-size:14px}
+.rg-fiche .rg-dates time,.rg-dates time,.rg-due .when{font-family:var(--font);font-variant-numeric:tabular-nums;font-weight:600;color:#B84A1C}
+
+/* onglet organismes */
+.rg-helpbar{display:flex;justify-content:flex-end;margin:-6px 0 14px}
+.rg-help-t{all:unset;cursor:pointer;font:500 15px/1 var(--font);color:#1B2A5E;text-decoration:underline;text-underline-offset:4px}
+.rg-help{border:1px solid #1B2A5E;background:#F7F2E8;padding:18px 20px;margin-bottom:22px}
+.rg-help h2{font-size:19px;margin:0 0 6px}
+.rg-help[hidden],.rg-step[hidden],.rg-arrow[hidden],.rg-hint[hidden],.rg-card[hidden]{display:none}
+.rg-hint{font-size:14.5px;color:#3A4A82;margin:-4px 0 12px}
+.rg-sl{font-family:var(--font)}
+.rg-sl span{font-family:var(--font)!important}
+.rg-arrow{background:#C9BFAA}
+.rg-arrow::after{border-color:#C9BFAA}
+.rg-arrow.on{background:#D9622B;width:2.5px}
+.rg-arrow.on::after{border-color:#D9622B}
+.rg-box{font-family:var(--font)}
+.rg-box.reg{background:#DCE3F2;box-shadow:inset 0 0 0 1px #B9C3DD;gap:6px}
+.rg-box.reg:hover,.rg-box.reg:focus-visible,.rg-box.txt:hover{box-shadow:inset 0 0 0 1.5px #1B2A5E;transform:translateY(-2px)}
+.rg-box.reg[aria-pressed=true]{background:#1B2A5E;color:#F1EBDF}
+.rg-box.reg .ct{font:500 12.5px/1 var(--font);color:#3A4A82}
+.rg-box.reg[aria-pressed=true] .ct,.rg-box.reg[aria-pressed=true] small{color:#C3C9DE}
+.rg-box.txt{background:#F7F2E8;box-shadow:inset 0 0 0 1px #B9C3DD}
+.rg-box.txt[aria-pressed=true]{background:#1B2A5E;color:#F1EBDF;box-shadow:none}
+.rg-box.txt[aria-pressed=true] small{color:#C3C9DE}
+.rg-box.prof{background:#F7F2E8;box-shadow:inset 0 0 0 1px #D6CCB8;color:#3A4A82;gap:6px;min-height:118px}
+.rg-box.prof svg{width:36px;height:36px}
+.rg-box.prof.on{background:#F7F2E8;color:#1B2A5E;box-shadow:inset 0 0 0 2px #D9622B;transform:none}
+.rg-box.prof.on small.chk{display:inline-flex;gap:6px;align-items:center;color:#B84A1C;font-weight:600}
+.rg-box.prof .chk::before{content:"";width:14px;height:14px;background:#D9622B url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 6.5' fill='none' stroke='%231B1B1B' stroke-width='2.2'/%3E%3C/svg%3E") center/14px no-repeat}
+.rg-card{background:#F7F2E8;box-shadow:inset 0 0 0 1px #1B2A5E}
+.rg-card .nx{color:#B84A1C;font-weight:600}
+.rg-pos{font-family:var(--font)}
+.rg-btn{font-family:var(--font)}
+.rg-btn.primary{background:#1B2A5E;color:#F1EBDF}
+.rg-link{color:#1B2A5E}
+.rg-tag,.rg-body h4,.rg-h2 small{font-family:var(--font)!important;text-transform:none!important;letter-spacing:0!important}
+.rg-body h4{font-size:14px!important;font-weight:600!important;color:#1B2A5E!important}
+.sw{box-shadow:inset 0 0 0 1.5px #1B2A5E}
+.sw.force{background:#1B2A5E}
+.sw.prep{border-color:#1B2A5E}
+
+@media (max-width:900px){
+  .rg-pcards{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  .rg-tabs{border-bottom:0;flex-direction:column;align-items:stretch}
+  .rg-tabs [role=tablist]{border-bottom:1px solid #1B2A5E}
+  .rg-tabs [role=tab]{flex:1;text-align:center;font-size:14.5px;padding:12px 8px}
+  .rg-reset{align-self:flex-end}
+  .rg-pcards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .rg-pc{min-height:112px;padding:14px 8px;gap:8px}
+  .rg-pc svg{width:36px;height:36px}
+  .rg-pc b{font-size:15px}
+  .rg-markets{margin-top:28px}
+  .rg-lines{display:none}
+}
+@media (prefers-reduced-motion:reduce){.rg-pc,.rg-mk,.rg-fiche,.chev{transition:none!important;animation:none!important}}
+.rg-markets.empty{margin-top:22px}
+.rg-pick{grid-column:1/-1;margin:0;font-size:15.5px;color:#3A4A82}

@@ -46,7 +46,7 @@
   },
   {
    "id": "ban",
-   "n": "Banque ou assureur",
+   "n": "Banque ou assurance",
    "s": "et leurs filiales"
   },
   {
@@ -196,7 +196,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Valeurs limites d'émission dans l'air"
   },
   {
    "id": "ma-code-travail",
@@ -241,7 +242,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Conditions de travail, santé et sécurité"
   },
   {
    "id": "cgem-rse",
@@ -283,7 +285,8 @@
     }
    ],
    "dates": [],
-   "note": ""
+   "note": "",
+   "sous": "Démarche RSE labellisée, volontaire"
   },
   {
    "id": "ma-28-00",
@@ -326,7 +329,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Tri, traçabilité et élimination des déchets"
   },
   {
    "id": "ue-inn",
@@ -369,7 +373,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Certificat de capture pour les produits de la mer"
   },
   {
    "id": "ma-47-09",
@@ -416,7 +421,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Audit énergétique des gros consommateurs"
   },
   {
    "id": "ma-99-12",
@@ -468,7 +474,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Principes du droit de l'environnement"
   },
   {
    "id": "ma-36-15",
@@ -516,7 +523,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Prélèvements et rejets d'eau"
   },
   {
    "id": "ma-77-15",
@@ -565,7 +573,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Fabrication et vente de sacs en plastique"
   },
   {
    "id": "ma-ammc-03-19",
@@ -611,7 +620,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Rapport ESG annuel des émetteurs"
   },
   {
    "id": "ma-49-17",
@@ -668,7 +678,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Études d'impact et audits environnementaux"
   },
   {
    "id": "ma-19-20",
@@ -722,7 +733,8 @@
    ],
    "impact": "direct",
    "due": 2027,
-   "note": ""
+   "note": "",
+   "sous": "Quotas de femmes dans les conseils"
   },
   {
    "id": "ma-bam-climat",
@@ -764,7 +776,8 @@
     }
    ],
    "impact": "indirect",
-   "note": ""
+   "note": "",
+   "sous": "Risques climatiques dans la gestion des banques"
   },
   {
    "id": "ma-82-21",
@@ -812,7 +825,8 @@
     }
    ],
    "impact": "opportunite",
-   "note": ""
+   "note": "",
+   "sous": "Produire sa propre électricité renouvelable"
   },
   {
    "id": "ue-batteries",
@@ -862,7 +876,8 @@
    ],
    "impact": "direct",
    "due": 2027,
-   "note": ""
+   "note": "",
+   "sous": "Empreinte carbone et vigilance des batteries"
   },
   {
    "id": "ue-cbam",
@@ -927,7 +942,8 @@
    "impact": "direct",
    "due": 2027,
    "academie": "https://academie-reframe4impact.netlify.app/",
-   "note": ""
+   "note": "",
+   "sous": "Ajustement carbone aux frontières"
   },
   {
    "id": "ue-csrd",
@@ -994,7 +1010,8 @@
    ],
    "impact": "indirect",
    "due": 2027,
-   "note": ""
+   "note": "",
+   "sous": "Données de durabilité demandées par les clients"
   },
   {
    "id": "ue-eudr",
@@ -1060,7 +1077,8 @@
    ],
    "impact": "direct",
    "due": 2026,
-   "note": ""
+   "note": "",
+   "sous": "Produits liés à la déforestation"
   },
   {
    "id": "acaps-climat",
@@ -1095,7 +1113,8 @@
    ],
    "dates": [],
    "exp": "",
-   "obl": []
+   "obl": [],
+   "sous": "Périls climatiques dans la gouvernance des assureurs"
   },
   {
    "id": "ue-csddd",
@@ -1148,7 +1167,8 @@
    ],
    "impact": "indirect",
    "due": 2029,
-   "note": ""
+   "note": "",
+   "sous": "Vigilance sur la chaîne de valeur"
   },
   {
    "id": "ue-empco",
@@ -1199,7 +1219,8 @@
     }
    ],
    "impact": "indirect",
-   "note": ""
+   "note": "",
+   "sous": "Allégations environnementales et labels"
   },
   {
    "id": "ue-espr",
@@ -1252,7 +1273,8 @@
     }
    ],
    "impact": "indirect",
-   "note": ""
+   "note": "",
+   "sous": "Écoconception et passeport numérique"
   },
   {
    "id": "ue-travail-force",
@@ -1299,7 +1321,8 @@
    ],
    "impact": "direct",
    "due": 2027,
-   "note": ""
+   "note": "",
+   "sous": "Produits issus du travail forcé"
   },
   {
    "id": "bam-1w2025",
@@ -1339,7 +1362,8 @@
    ],
    "exp": "",
    "obl": [],
-   "note": ""
+   "note": "",
+   "sous": "Publication des risques climatiques des banques"
   },
   {
    "id": "bam-2w2025",
@@ -1387,7 +1411,8 @@
      "u": "https://fr.le360.ma/economie/taxe-carbone-europeenne-le-secteur-bancaire-marocain-egalement-concerne_JBGTN3Z4YZA6RCRZ64GEOHI22Q/"
     }
    ],
-   "note": ""
+   "note": "",
+   "sous": "Données climat demandées aux grands emprunteurs"
   },
   {
    "id": "label-pme",
@@ -1425,7 +1450,8 @@
    ],
    "dates": [],
    "exp": "",
-   "note": ""
+   "note": "",
+   "sous": "Démarche RSE des PME, volontaire"
   },
   {
    "id": "ue-cbam-aval",
@@ -1479,7 +1505,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Pièces et produits en acier ou aluminium"
   },
   {
    "id": "ue-ppwr",
@@ -1532,7 +1559,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Exigences sur les emballages"
   },
   {
    "id": "ue-rep-textile",
@@ -1584,7 +1612,8 @@
    ],
    "impact": "indirect",
    "due": 2028,
-   "note": ""
+   "note": "",
+   "sous": "Responsabilité élargie du producteur textile"
   },
   {
    "id": "ma-62-25",
@@ -1595,7 +1624,8 @@
     "etat"
    ],
    "p": [
-    "ind"
+    "ind",
+    "exp"
    ],
    "sect": [
     "tous"
@@ -1636,7 +1666,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Registre carbone et marché du carbone"
   },
   {
    "id": "ma-pact-decarbonation",
@@ -1680,7 +1711,8 @@
     }
    ],
    "impact": "opportunite",
-   "note": ""
+   "note": "",
+   "sous": "Financement du conseil en décarbonation"
   },
   {
    "id": "ma-taxe-carbone",
@@ -1691,7 +1723,8 @@
     "etat"
    ],
    "p": [
-    "ind"
+    "ind",
+    "exp"
    ],
    "sect": [
     "metaux",
@@ -1728,7 +1761,8 @@
     }
    ],
    "impact": "direct",
-   "note": ""
+   "note": "",
+   "sous": "Prix du carbone national, en préparation"
   },
   {
    "id": "taxonomie",
@@ -1773,7 +1807,8 @@
     }
    ],
    "obl": [],
-   "note": ""
+   "note": "",
+   "sous": "Classement des activités vertes"
   },
   {
    "id": "uk-cbam",
@@ -1828,7 +1863,8 @@
    ],
    "impact": "direct",
    "due": 2027,
-   "note": ""
+   "note": "",
+   "sous": "Ajustement carbone aux frontières"
   }
  ]
 }

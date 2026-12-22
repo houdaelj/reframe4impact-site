@@ -70,15 +70,35 @@ def main_html(d):
     return f"""<main id="rg-app" data-src="/assets/reglementations/data.json?v={e(d['version'])}">
 <section class="rg-head"><div class="wrap">
 <a class="rg-back" href="/fr/reglementations/">← Carte du monde</a>
-<h1>Maroc : qui impose quoi, à qui et quand</h1>
+<h1>Quels textes concernent votre entreprise ?</h1>
+<div class="rg-tabs">
+<div role="tablist" aria-label="Mode d'exploration">
+<button type="button" role="tab" id="rg-tab-prof" aria-controls="rg-p-prof" aria-selected="true">Par profil d'entreprise</button>
+<button type="button" role="tab" id="rg-tab-org" aria-controls="rg-p-org" aria-selected="false" tabindex="-1">Par organisme ou marché</button>
+</div>
+<button type="button" class="rg-reset" id="rg-reset"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M3 8a5 5 0 1 0 1.5-3.6M3 2.5v2.8h2.8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Réinitialiser</button>
+</div>
 </div></section>
 
-<section class="rg-guide"><div class="wrap">
-<div class="rg-step"><p class="rg-sl"><span>1</span>Qui impose ?</p><div class="rg-tier rg-t1" id="rg-regs"></div></div>
-<div class="rg-arrow" aria-hidden="true"></div>
-<div class="rg-step"><p class="rg-sl"><span>2</span>Quoi ? <em id="rg-txh"></em></p><div class="rg-tier rg-t2" id="rg-texts" aria-live="polite"></div></div>
-<div class="rg-arrow" aria-hidden="true"></div>
-<div class="rg-step"><p class="rg-sl"><span>3</span>À qui ?</p><div class="rg-tier rg-t3" id="rg-profs"></div></div>
+<section class="rg-panel" id="rg-p-prof" role="tabpanel" aria-labelledby="rg-tab-prof"><div class="wrap">
+<div class="rg-flow" id="rg-flow">
+<div class="rg-pcards" id="rg-pcards" role="group" aria-label="Profils d'entreprise"></div>
+<svg class="rg-lines" id="rg-lines" aria-hidden="true"></svg>
+<div class="rg-markets" id="rg-markets" aria-live="polite"></div>
+</div>
+</div></section>
+
+<section class="rg-panel" id="rg-p-org" role="tabpanel" aria-labelledby="rg-tab-org" hidden><div class="wrap">
+<div class="rg-helpbar"><button type="button" class="rg-help-t" id="rg-help-t" aria-expanded="false">Afficher l'aide pas à pas</button></div>
+<div class="rg-help" id="rg-help" hidden>
+<h2>Explorez les réglementations de durabilité au Maroc</h2>
+<p>Sélectionnez un organisme ou un marché, puis un texte pour découvrir les entreprises susceptibles d'être concernées.</p>
+</div>
+<div class="rg-step"><h2 class="rg-sl"><span>1</span>Qui fixe les exigences ?</h2><p class="rg-hint" data-h="1">Sélectionnez un organisme ou un marché pour afficher les textes associés.</p><div class="rg-tier rg-t1" id="rg-regs"></div></div>
+<div class="rg-arrow" id="rg-a1" aria-hidden="true"></div>
+<div class="rg-step" id="rg-s2"><h2 class="rg-sl"><span>2</span>Quels textes et référentiels ? <em id="rg-txh"></em></h2><p class="rg-hint" data-h="2"></p><div class="rg-tier rg-t2" id="rg-texts" aria-live="polite"></div></div>
+<div class="rg-arrow" id="rg-a2" aria-hidden="true"></div>
+<div class="rg-step" id="rg-s3"><h2 class="rg-sl"><span>3</span>Quelles entreprises sont concernées ?</h2><p class="rg-hint" data-h="3"></p><div class="rg-tier rg-t3" id="rg-profs"></div></div>
 <div class="rg-card" id="rg-card" aria-live="polite"></div>
 </div></section>
 
