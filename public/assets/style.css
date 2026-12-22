@@ -195,7 +195,7 @@ body:has(section[data-page="academie"].on) .tools .btn-primary{background:transp
 .acad-intro p{margin-top:14px}
 .acad-count{display:none;font-size:16px!important;font-weight:600;color:var(--ink)!important}
 .acad-count a{color:var(--terra)}
-.acad-grid-wrap{padding-top:0}
+.block.acad-grid-wrap{padding-top:0}
 .acad-grid{display:grid;grid-template-columns:2fr 1fr;gap:16px;align-items:stretch}
 .acad-grid > *{min-width:0}
 .status{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
