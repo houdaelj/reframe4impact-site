@@ -24,6 +24,12 @@
   to = "/en/services/"
   status = 301
 
+# Page Analyses renommée « Décryptages » le 22/12
+[[redirects]]
+  from = "/fr/analyses/*"
+  to = "/fr/decryptages/"
+  status = 301
+
 [[headers]]
   for = "/*"
   [headers.values]

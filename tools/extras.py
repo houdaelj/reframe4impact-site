@@ -31,7 +31,7 @@ open(OUT+'/netlify.toml','w').write('''[build]
     Referrer-Policy = "strict-origin-when-cross-origin"
 ''')
 open(OUT+'/robots.txt','w').write(f'User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n')
-paths=['', 'expertises/','analyses/','academie/','contact/','mentions-legales/','confidentialite/']
+paths=['', 'expertises/','decryptages/','academie/','contact/','mentions-legales/','confidentialite/']
 en=['', 'services/','insights/','academy/','contact/','legal-notice/','privacy/']
 urls=''.join(f'<url><loc>{DOMAIN}/fr/{a}</loc><xhtml:link rel="alternate" hreflang="fr" href="{DOMAIN}/fr/{a}"/><xhtml:link rel="alternate" hreflang="en" href="{DOMAIN}/en/{b}"/></url><url><loc>{DOMAIN}/en/{b}</loc><xhtml:link rel="alternate" hreflang="fr" href="{DOMAIN}/fr/{a}"/><xhtml:link rel="alternate" hreflang="en" href="{DOMAIN}/en/{b}"/></url>' for a,b in zip(paths,en))
 urls+=f'<url><loc>{DOMAIN}/fr/reglementations/</loc></url><url><loc>{DOMAIN}/fr/reglementations/maroc/</loc></url>'
