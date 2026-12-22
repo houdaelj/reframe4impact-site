@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22b",
+ "version": "2026-12-22c",
  "verifie": "22 décembre 2026",
  "regulateurs": [
   {
@@ -144,6 +144,7 @@
  "statuts": {
   "force": "Obligatoire, en vigueur",
   "avenir": "Adopté, application à venir",
+  "accord": "Accord provisoire, adoption formelle en attente",
   "prep": "En préparation",
   "vol": "Volontaire ou appui"
  },
@@ -1174,8 +1175,12 @@
    "exp": "Les grands distributeurs et industriels européens anticipent : attendez-vous à des audits sociaux et environnementaux plus fréquents.",
    "src": [
     {
-     "t": "Directive Omnibus I (EUR-Lex)",
-     "u": "https://eur-lex.europa.eu/eli/dir/2026/470/oj"
+     "t": "Directive CSDDD 2024/1760, version consolidée au 18/03/2026 (EUR-Lex)",
+     "u": "https://eur-lex.europa.eu/eli/dir/2024/1760/2026-03-18/fra"
+    },
+    {
+     "t": "Commission européenne, devoir de vigilance",
+     "u": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en?prefLang=fr"
     },
     {
      "t": "Latham & Watkins, publication au JO",
@@ -1481,8 +1486,8 @@
   {
    "id": "ue-cbam-aval",
    "j": "UE",
-   "y": 2025,
-   "s": "prep",
+   "y": 2026,
+   "s": "accord",
    "r": [
     "ue"
    ],
@@ -1501,12 +1506,12 @@
    ],
    "n": "Extension du CBAM aux produits aval",
    "titre": "Proposition de règlement COM(2025) 989 étendant le CBAM aux produits en aval et renforçant la lutte contre le contournement",
-   "ref": "Procédure 2025/0419(COD), non adoptée",
-   "d": "Étendrait le CBAM à des produits transformés contenant beaucoup d'acier ou d'aluminium (pièces, composants, équipements) et ajouterait des règles anti-contournement.",
+   "ref": "Procédure 2025/0419(COD) : accord provisoire du 1er décembre 2026, adoption formelle en attente",
+   "d": "Accord provisoire entre le Parlement européen et le Conseil le 1er décembre 2026 : le CBAM s'étendra à 417 produits en aval contenant beaucoup d'acier ou d'aluminium (vis, boulons, fils, tubes, radiateurs, électroménager, mobilier métallique…) à partir du 1er janvier 2028, avec des règles anti-contournement renforcées. Le Parlement et le Conseil doivent encore l'adopter formellement.",
    "qui": "Fabricants de produits métalliques transformés exportés vers l'UE, y compris équipementiers.",
    "obl": [
-    "Si adoptée : mêmes obligations de données d'émissions que pour l'acier et l'aluminium bruts.",
-    "Liste exacte des produits à confirmer dans le texte final."
+    "Mêmes obligations de données d'émissions que pour l'acier et l'aluminium bruts, à partir du 1er janvier 2028.",
+    "Vérifier si vos codes douaniers figurent dans la liste des 417 produits, dès sa publication officielle."
    ],
    "dates": [
     {
@@ -1514,24 +1519,33 @@
      "l": "Orientation générale du Conseil"
     },
     {
-     "d": "2026-07-06",
-     "l": "Vote de la commission ENVI du Parlement"
+     "d": "2026-12-01",
+     "l": "Accord provisoire Parlement-Conseil"
+    },
+    {
+     "d": "2028-01-01",
+     "l": "Application aux 417 produits en aval"
     }
    ],
    "exp": "Les équipementiers automobiles et fabricants de pièces métalliques marocains pourraient entrer dans le champ.",
    "src": [
     {
-     "t": "CBAM Pulse, état des lieux 2026",
-     "u": "https://cbampulse.com/guides/state-of-cbam-2026"
+     "t": "Parlement européen, communiqué du 01/12/2026",
+     "u": "https://www.europarl.europa.eu/pdfs/news/expert/2026/12/press_release/20261125IPR49090/20261125IPR49090_en.pdf"
     },
     {
-     "t": "Publicea, extension aval",
-     "u": "https://publicea.be/insights/cbam-definitive-phase-downstream-extension"
+     "t": "Conseil de l'UE, communiqué du 01/12/2026",
+     "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/"
+    },
+    {
+     "t": "Commission européenne, IP/26/2634",
+     "u": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2634"
     }
    ],
    "impact": "direct",
    "note": "",
-   "sous": "Pièces et produits en acier ou aluminium"
+   "sous": "417 produits en acier ou aluminium dès 2028",
+   "due": 2028
   },
   {
    "id": "ue-ppwr",
