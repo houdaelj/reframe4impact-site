@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Génère public/fr/reglementations/index.html.
+"""Génère la section Réglementations du site :
+- public/fr/reglementations/index.html : carte du monde cliquable (entrée de la section) ;
+- public/fr/reglementations/maroc/index.html : cartographie du Maroc (parcours en 3 clics).
 
 L'en-tête, le pied de page et les balises <head> sont copiés depuis la page
 Académie déjà générée (public/fr/academie/index.html), pour rester aligné sur le
@@ -17,12 +19,18 @@ ROOT = Path(__file__).resolve().parents[2]
 PUB = ROOT / "public"
 TPL = PUB / "fr" / "academie" / "index.html"
 DATA = PUB / "assets" / "reglementations" / "data.json"
-OUT = PUB / "fr" / "reglementations" / "index.html"
+OUT_HUB = PUB / "fr" / "reglementations" / "index.html"
+OUT = PUB / "fr" / "reglementations" / "maroc" / "index.html"
+MONDE = Path(__file__).resolve().parent / "monde.json"
 
-TITLE = "Cartographie réglementaire ESG : qui impose quoi, à qui et quand · ReFrame 4Impact"
+TITLE = "Maroc : réglementation ESG, qui impose quoi, à qui et quand · ReFrame 4Impact"
+HUB_TITLE = "Cartographie réglementaire ESG par pays · ReFrame 4Impact"
+HUB_DESC = ("Carte du monde des réglementations durabilité et ESG : qui impose quoi, à qui et quand, pays par pays. "
+            "Disponible pour le Maroc, avec les textes européens qui touchent ses exportateurs.")
+HUB_URL = "https://reframe4impact.com/fr/reglementations/"
 DESC = ("Les réglementations durabilité et ESG qui s'appliquent aux entreprises marocaines et aux "
         "exportateurs vers l'Union européenne : textes, dates d'application, profils et secteurs concernés, sources officielles.")
-URL = "https://reframe4impact.com/fr/reglementations/"
+URL = "https://reframe4impact.com/fr/reglementations/maroc/"
 
 e = html.escape
 
@@ -61,7 +69,8 @@ def main_html(d):
     )
     return f"""<main id="rg-app" data-src="/assets/reglementations/data.json?v={e(d['version'])}">
 <section class="rg-head"><div class="wrap">
-<h1>Cartographie réglementaire ESG : qui impose quoi, à qui et quand</h1>
+<a class="rg-back" href="/fr/reglementations/">← Carte du monde</a>
+<h1>Maroc : qui impose quoi, à qui et quand</h1>
 </div></section>
 
 <section class="rg-guide"><div class="wrap">
@@ -88,7 +97,6 @@ def main_html(d):
 <div class="block"><div class="wrap" style="display:block">
 <div class="acad-band" style="grid-template-columns:1fr">
 <div style="display:grid;gap:14px">
-<p class="eyebrow">Et pour votre entreprise ?</p>
 <h2>Quels textes s'appliquent vraiment à vous, et par quoi commencer ?</h2>
 <p>ReFrame 4Impact accompagne les entreprises marocaines et les exportateurs dans leur démarche RSE et leur mise en conformité ESG, du diagnostic au reporting.</p>
 <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-primary" href="https://calendly.com/contact-reframe4impact/30min" rel="noopener" target="_blank">Réserver un échange <span class="arr">→</span></a><a class="btn btn-ghost" href="https://academie.reframe4impact.com/" rel="noopener" target="_blank">Parcours CBAM de l'Académie</a></div>
@@ -98,24 +106,20 @@ def main_html(d):
 </main>"""
 
 
-def build():
-    tpl = TPL.read_text(encoding="utf-8")
-    d = json.loads(DATA.read_text(encoding="utf-8"))
-    out = re.sub(r"<main>.*?</main>", lambda m: main_html(d), tpl, count=1, flags=re.S)
-    # <head> : titre, description, adresses
-    out = re.sub(r"<title>.*?</title>", f"<title>{e(TITLE)}</title>", out, count=1)
-    out = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + e(TITLE), out)
-    out = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + e(DESC), out)
-    out = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + e(DESC), out)
-    out = re.sub(r'(<meta name="twitter:title" content=")[^"]*', lambda m: m.group(1) + e(TITLE), out)
-    out = re.sub(r'(<meta name="twitter:description" content=")[^"]*', lambda m: m.group(1) + e(DESC), out)
-    out = out.replace("https://reframe4impact.com/fr/academie/", URL)
+def page(tpl, d, main, title, desc, url, js=True):
+    out = re.sub(r"<main>.*?</main>", lambda m: main, tpl, count=1, flags=re.S)
+    out = re.sub(r"<title>.*?</title>", f"<title>{e(title)}</title>", out, count=1)
+    for key in ('property="og:title"', 'name="twitter:title"'):
+        out = re.sub(r'(<meta ' + key + r' content=")[^"]*', lambda m: m.group(1) + e(title), out)
+    for key in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
+        out = re.sub(r'(<meta ' + key + r' content=")[^"]*', lambda m: m.group(1) + e(desc), out)
+    out = out.replace("https://reframe4impact.com/fr/academie/", url)
     # pas de version anglaise pour l'instant
     out = re.sub(r'<link rel="alternate" hreflang="en"[^>]*>\n?', "", out)
     out = re.sub(r'<link rel="alternate" hreflang="x-default"[^>]*>\n?', "", out)
     out = out.replace('href="/en/academy/" hreflang="en"', 'href="/en/" hreflang="en"')
-    out = out.replace('href="/fr/academie/" hreflang="fr"', 'href="/fr/reglementations/" hreflang="fr"')
-    # navigation : plus de page courante
+    out = out.replace('href="/fr/academie/" hreflang="fr"', f'href="{url.replace("https://reframe4impact.com", "")}" hreflang="fr"')
+    # navigation : la section Réglementations est la page courante
     out = out.replace('<a aria-current="page" class="acad" href="/fr/academie/">', '<a class="acad" href="/fr/academie/">')
     out = out.replace('<a href="/fr/reglementations/">Réglementations</a>', '<a aria-current="page" href="/fr/reglementations/">Réglementations</a>', 1)
     out = out.replace('<link rel="stylesheet" href="/assets/style.css">',
@@ -123,11 +127,74 @@ def build():
     # la cartographie garde son édition spéciale « La Route » (Familjen Grotesk), à la demande de Houda (22/12)
     out = out.replace("family=Archivo:wdth,wght@62..125,400..800&", "family=Familjen+Grotesk:wght@400;500;600;700&")
     out = out.replace('<meta name="theme-color" content="#FEFDFB">', '<meta name="theme-color" content="#F1EBDF">')
-    out = out.replace('<script src="/assets/site.js" defer></script>',
-                      f'<script src="/assets/site.js" defer></script>\n<script src="/assets/reglementations/carto.js?v={e(d["version"])}" defer></script>')
+    if js:
+        out = out.replace('<script src="/assets/site.js" defer></script>',
+                          f'<script src="/assets/site.js" defer></script>\n<script src="/assets/reglementations/carto.js?v={e(d["version"])}" defer></script>')
+    return out
+
+
+def hub_html(d):
+    m = json.loads(MONDE.read_text(encoding="utf-8"))
+    n_ma = sum(1 for t in d["textes"] if t["j"] == "MA")
+    n_ext = len(d["textes"]) - n_ma
+    cx, cy = m["maC"]
+    (bx0, by0), (bx1, by1) = m["maB"]
+    ex, ey = m["euCtr"]
+    lx, ly = bx0 - 100, cy + 2  # étiquette du Maroc, dans l'Atlantique
+    svg = f"""<svg class="wm" viewBox="0 0 {m['w']} {m['h']}" data-mobile="330 40 370 300" role="img" aria-labelledby="wm-t">
+<title id="wm-t">Carte du monde : le Maroc est disponible, l'Union européenne arrive bientôt</title>
+<path class="wm-c" d="{m['rest']}"/>
+<g class="wm-eu" tabindex="0" role="note" aria-label="Union européenne : bientôt"><path d="{m['euC']}"/></g>
+<a class="wm-ma" href="/fr/reglementations/maroc/" aria-label="Maroc : ouvrir la cartographie">
+<path d="{m['ma']}"/>
+<line x1="{lx + 62:.1f}" y1="{ly - 4:.1f}" x2="{cx - 6:.1f}" y2="{cy:.1f}"/>
+<text x="{lx:.1f}" y="{ly - 8:.1f}" class="wm-l1">Maroc</text>
+<text x="{lx:.1f}" y="{ly + 8:.1f}" class="wm-l2">Ouvrir</text>
+</a>
+<text x="{ex + 20:.1f}" y="{ey - 34:.1f}" class="wm-eu-l" aria-hidden="true">Union européenne, bientôt</text>
+</svg>"""
+    return f"""<main id="rg-hub">
+<section class="rg-head"><div class="wrap">
+<h1>Cartographie réglementaire ESG : qui impose quoi, à qui et quand</h1>
+<p class="rg-intro">Les réglementations durabilité et ESG, pays par pays : les textes, les autorités qui les portent, les entreprises concernées et les échéances, chacun avec sa source officielle. Cliquez sur un pays pour l'explorer.</p>
+</div></section>
+
+<section class="rg-world"><div class="wrap">
+{svg}
+</div></section>
+
+<section class="rg-places"><div class="wrap">
+<a class="rg-place on" href="/fr/reglementations/maroc/">
+<h2>Maroc</h2>
+<p>Notre terrain d'expertise. ReFrame 4Impact est un cabinet marocain : nous suivons au quotidien les textes de l'État, de l'AMMC, de Bank Al-Maghrib, de l'ACAPS et de la CGEM, et les règles européennes qui s'imposent aux exportateurs marocains.</p>
+<p class="rg-num"><strong>{n_ma}</strong> textes marocains et <strong>{n_ext}</strong> textes de ses marchés d'export, vérifiés au {e(d['verifie'])}.</p>
+<span class="btn btn-primary">Explorer le Maroc <span class="arr">→</span></span>
+</a>
+<div class="rg-place soon">
+<h2>Union européenne</h2>
+<p>CSRD, CSDDD, CBAM, EUDR, emballages, écoconception : la cartographie européenne est en préparation. En attendant, les textes européens qui touchent les exportateurs marocains figurent déjà dans la page Maroc.</p>
+<p class="rg-soon">Bientôt disponible</p>
+</div>
+<p class="rg-ask">Un pays vous intéresse ? <a href="/fr/contact/">Dites-le nous</a>, nous priorisons les prochaines cartes selon vos demandes.</p>
+</div></section>
+
+<section class="block"><div class="wrap" style="display:block">
+<p class="rg-disc">Page d'information, pas un avis juridique : vérifiez toujours les textes officiels avant de décider.</p>
+</div></section>
+</main>
+<script>
+(function(){{var s=document.querySelector('svg.wm');if(!s)return;var full=s.getAttribute('viewBox'),mob=s.getAttribute('data-mobile'),mq=matchMedia('(max-width:700px)');
+function f(){{s.setAttribute('viewBox',mq.matches?mob:full)}}f();mq.addEventListener?mq.addEventListener('change',f):mq.addListener(f);}})();
+</script>"""
+
+
+def build():
+    tpl = TPL.read_text(encoding="utf-8")
+    d = json.loads(DATA.read_text(encoding="utf-8"))
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(out, encoding="utf-8")
-    print(f"OK {OUT.relative_to(ROOT)} ({len(d['textes'])} textes)")
+    OUT.write_text(page(tpl, d, main_html(d), TITLE, DESC, URL), encoding="utf-8")
+    OUT_HUB.write_text(page(tpl, d, hub_html(d), HUB_TITLE, HUB_DESC, HUB_URL, js=False), encoding="utf-8")
+    print(f"OK {OUT_HUB.relative_to(ROOT)} et {OUT.relative_to(ROOT)} ({len(d['textes'])} textes)")
 
 
 if __name__ == "__main__":

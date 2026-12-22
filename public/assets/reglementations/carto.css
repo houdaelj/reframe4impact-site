@@ -117,3 +117,44 @@ button.rg-box:hover{box-shadow:inset 0 0 0 1.5px var(--green)}
   .rg-t3{grid-template-columns:repeat(5,minmax(0,1fr))}
 }
 .rg-box.txt .due{position:static;margin-top:4px}
+
+/* Entrée de la section : carte du monde cliquable */
+.rg-back{display:inline-block;margin-bottom:14px;color:var(--ink);font-weight:500;font-size:15px;text-underline-offset:3px}
+.rg-intro{font-size:18px;line-height:1.55;color:var(--muted);max-width:64ch;margin-top:14px}
+.rg-world{padding-block:18px 8px}
+.wm{display:block;width:100%;height:auto;overflow:visible}
+.wm-c{fill:#E2D8C3;stroke:#F1EBDF;stroke-width:.5}
+.wm-eu path{fill:#C9CEDF;stroke:#F1EBDF;stroke-width:.5;transition:fill .2s}
+.wm-eu:hover path,.wm-eu:focus path{fill:#B3BAD3}
+.wm-eu:focus{outline:none}
+.wm-eu-l{font:500 11px/1 var(--font);fill:#3A4A82}
+.wm-ma path{fill:#1B2A5E;stroke:#1B2A5E;stroke-width:.6;transition:fill .2s}
+.wm-ma:hover path,.wm-ma:focus path{fill:#D9622B;stroke:#D9622B}
+.wm-ma line{stroke:#1B2A5E;stroke-width:.8}
+.wm-ma text{fill:#1B2A5E;font-family:var(--font)}
+.wm-l1{font-size:19px;font-weight:700}
+.wm-l2{font-size:12.5px;font-weight:500;fill:#D9622B!important;text-decoration:underline}
+.wm-ma:focus{outline:none}
+.wm-ma:focus-visible path{stroke:#D9622B;stroke-width:2}
+.rg-places{padding-block:28px 8px}
+.rg-places .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.rg-place{display:grid;align-content:start;gap:12px;padding:28px 30px;text-decoration:none;color:inherit}
+.rg-place h2{font-size:clamp(26px,2.8vw,36px)}
+.rg-place p{max-width:60ch}
+.rg-place.on{background:#1B2A5E;color:#F1EBDF}
+.rg-place.on h2{color:#F1EBDF}
+.rg-place.on p{color:#D3D8E8}
+.rg-place.on .rg-num strong{color:#F1EBDF;font-size:1.15em}
+.rg-place.on .btn{justify-self:start;margin-top:6px;--btn-bg:#D9622B;--btn-ink:#1B1B1B;--btn-hover:#E8733C}
+.rg-place.on:hover .btn{filter:brightness(1.06)}
+.rg-place.on:focus-visible{outline:3px solid #D9622B;outline-offset:3px}
+.rg-place.soon{border:1px dashed #9AA3C4;background:#F7F2E8}
+.rg-place.soon p{color:var(--muted)}
+.rg-soon{font-weight:600;color:#D9622B!important}
+.rg-ask{grid-column:1/-1;color:var(--muted)}
+.rg-ask a{color:var(--ink);font-weight:600}
+@media (max-width:700px){
+  .rg-places .wrap{grid-template-columns:1fr}
+  .rg-place{padding:22px 20px}
+  .wm-l1{font-size:13px}
+}
